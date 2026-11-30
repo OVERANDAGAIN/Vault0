@@ -1,410 +1,46 @@
 {
-  "nodes": [
-    {
-      "id": "0000000000000003",
-      "type": "group",
-      "x": -908,
-      "y": -522,
-      "width": 688,
-      "height": 302,
-      "color": "#64748B",
-      "label": "广告全流程与研究主题"
-    },
-    {
-      "id": "0000000000000028",
-      "type": "group",
-      "x": 269,
-      "y": -522,
-      "width": 687,
-      "height": 162,
-      "color": "#396A9A",
-      "label": "匹配与排序"
-    },
-    {
-      "id": "000000000000002d",
-      "type": "group",
-      "x": 273,
-      "y": 274,
-      "width": 682,
-      "height": 278,
-      "color": "#95723E",
-      "label": "竞价与生成式呈现"
-    },
-    {
-      "id": "0000000000000033",
-      "type": "group",
-      "x": -908,
-      "y": 170,
-      "width": 691,
-      "height": 167,
-      "color": "#396A9A",
-      "label": "消费者影响与测量"
-    },
-    {
-      "id": "0000000000000001",
-      "type": "text",
-      "x": -185,
-      "y": -65,
-      "width": 370,
-      "height": 106,
-      "color": "#64748B",
-      "text": "# LLM 改造数字广告\n\n文献截至 2026 年 11 月 30 日"
-    },
-    {
-      "id": "0000000000000006",
-      "type": "text",
-      "x": -142,
-      "y": -271,
-      "width": 284,
-      "height": 109,
-      "color": "#64748B",
-      "text": "# 调研与洞察\n\n用户需求 · 商业意图  \n**广义 AI 有综述，LLM 研究分散**"
-    },
-    {
-      "id": "0000000000000007",
-      "type": "text",
-      "x": -538,
-      "y": -63,
-      "width": 270,
-      "height": 109,
-      "color": "#396A9A",
-      "text": "# 策划与创意\n\n传播策略 · 素材生成  \n**生成创意已有综述**"
-    },
-    {
-      "id": "0000000000000008",
-      "type": "text",
-      "x": 270,
-      "y": -66,
-      "width": 262,
-      "height": 98,
-      "color": "#64748B",
-      "text": "# 媒介策划与投放\n\n渠道购买 · 单次投放"
-    },
-    {
-      "id": "0000000000000009",
-      "type": "text",
-      "x": -150,
-      "y": 164,
-      "width": 300,
-      "height": 112,
-      "color": "#95723E",
-      "text": "# 效果测量与反馈\n\n**消费者影响已有综述**  \n归因与投放反馈证据分散"
-    },
-    {
-      "id": "000000000000000a",
-      "type": "text",
-      "x": 630,
-      "y": -218,
-      "width": 310,
-      "height": 111,
-      "color": "#396A9A",
-      "text": "# 匹配与排序\n\n**已有专题综述**  \nLLM 用于召回、精排、相关性"
-    },
-    {
-      "id": "000000000000000b",
-      "type": "text",
-      "x": 630,
-      "y": 92,
-      "width": 310,
-      "height": 111,
-      "color": "#95723E",
-      "text": "# 分配与呈现\n\n传统竞价已有综述  \n回答内广告有机制框架"
-    },
-    {
-      "id": "0000000000000038",
-      "type": "text",
-      "x": -177,
-      "y": 380,
-      "width": 430,
-      "height": 126,
-      "color": "#397766",
-      "text": "# 拟写主线\n\n### 匹配排序 → 分配呈现 → 测量反馈\n\n比较传统投放与对话广告的**决策变化与效果证据**。"
-    },
-    {
-      "id": "000000000000001e",
-      "type": "text",
-      "x": -892,
-      "y": -485,
-      "width": 315,
-      "height": 111,
-      "color": "#95723E",
-      "text": "## AI 广告作业框架\n\n调研 → 策略内容 → 媒介发布 → 评估反馈  \n[Qin 和 Jiang · 2019](https://comm.ecnu.edu.cn/_upload/article/files/f2/ec/9b57b02e4d0c8a5083002edafb47/85782277-75ca-46e3-9677-7e2cf2749990.pdf#page=7)"
-    },
-    {
-      "id": "000000000000001f",
-      "type": "text",
-      "x": -559,
-      "y": -485,
-      "width": 320,
-      "height": 111,
-      "color": "#396A9A",
-      "text": "## 按广告流程归类 AI 研究\n\n调研分析 / 策略创意 / 媒介购买 / 效果评估  \n[Martínez Martínez 等 · 2022](https://nuevaepoca.revistalatinacs.org/index.php/revista/article/download/1693/4416?inline=1)"
-    },
-    {
-      "id": "0000000000000020",
-      "type": "text",
-      "x": -892,
-      "y": -358,
-      "width": 315,
-      "height": 121,
-      "color": "#95723E",
-      "text": "## 广告流程 × 技术作用\n\n数据 → 洞察 → 创意 → 投放 → 测量  \n个性化 / 自动化 / 创意增强 / 测量 / 虚实融合 / 伦理  \n[Yazici · 2026](https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2026.1854534/full)"
-    },
-    {
-      "id": "0000000000000021",
-      "type": "text",
-      "x": -559,
-      "y": -358,
-      "width": 320,
-      "height": 111,
-      "color": "#396A9A",
-      "text": "## 按引文聚类\n\nAI 广告创新 / 计算广告 / 程序化广告 / 广告效果  \n[Ford 等 · 2023](https://pureadmin.qub.ac.uk/ws/portalfiles/portal/710246770/AI_advertising_2023.pdf)"
-    },
-    {
-      "id": "0000000000000024",
-      "type": "text",
-      "x": -142,
-      "y": -456,
-      "width": 284,
-      "height": 116,
-      "color": "#64748B",
-      "text": "## LLM 广告能力\n\n创意 / 扩词 / 意图 / 投放自动化  \n能力 → 限制 → 实施  \n[Thomas · 2025](https://wjaets.com/sites/default/files/fulltext_pdf/WJAETS-2025-1025.pdf)"
-    },
-    {
-      "id": "0000000000000027",
-      "type": "text",
-      "x": -890,
-      "y": -74,
-      "width": 290,
-      "height": 111,
-      "color": "#396A9A",
-      "text": "## 预测式与生成式 AI\n\n预测式 · 定向、行为预测  \n生成式 · 内容生产、创意增强  \n[Sehgal 等 · 2026](https://journals.sagepub.com/doi/10.1177/09702385261457699)"
-    },
-    {
-      "id": "000000000000002a",
-      "type": "text",
-      "x": 285,
-      "y": -485,
-      "width": 317,
-      "height": 112,
-      "color": "#396A9A",
-      "text": "## 广告与内容召回\n\n广告定向 / 自然内容召回  \n倒排、双塔与混合检索  \n[Zhao 等 · 2026](https://zenodo.org/records/20521889)"
-    },
-    {
-      "id": "000000000000002b",
-      "type": "text",
-      "x": 624,
-      "y": -485,
-      "width": 317,
-      "height": 112,
-      "color": "#396A9A",
-      "text": "## 工业排序与 LLM\n\n召回 → 粗排 → 精排 → 重排  \nLLM 专节 · 召回、精排、相关性  \n[Gu、Zou 和 Li · 2026](https://guyulongcs.github.io/files/TOIS2026_DLTR.pdf)"
-    },
-    {
-      "id": "000000000000002c",
-      "type": "text",
-      "x": -892,
-      "y": 378,
-      "width": 315,
-      "height": 110,
-      "color": "#64748B",
-      "text": "## LLM 对话推荐\n\n直接做推荐 / 增强系统 / 辅助评估  \n普通商品与内容推荐  \n[Kim 和 Cho · 2026](https://www.sciencedirect.com/science/article/pii/S0957417426014211)"
-    },
-    {
-      "id": "000000000000002f",
-      "type": "text",
-      "x": 288,
-      "y": 308,
-      "width": 318,
-      "height": 106,
-      "color": "#396A9A",
-      "text": "## 自动出价与拍卖\n\n出价算法 → 均衡与效率 → 拍卖设计  \n[Aggarwal 等 · 2024 首稿](https://arxiv.org/html/2408.07685)"
-    },
-    {
-      "id": "0000000000000030",
-      "type": "text",
-      "x": 622,
-      "y": 308,
-      "width": 318,
-      "height": 106,
-      "color": "#95723E",
-      "text": "## 回答内广告机制\n\n回答改写 → 出价 → 预测 → 拍卖  \n[Feizi 等 · 2025](https://www.sigecom.org/exchanges/volume_22/2/FEIZI.pdf#page=5)"
-    },
-    {
-      "id": "0000000000000031",
-      "type": "text",
-      "x": 288,
-      "y": 429,
-      "width": 318,
-      "height": 108,
-      "color": "#95723E",
-      "text": "## 赞助影响四层\n\n商品提及 → 措辞与比较 → 行为引导 → 长期偏好  \n[Qiu 和 Mei · 2026](https://arxiv.org/html/2605.18673)"
-    },
-    {
-      "id": "0000000000000032",
-      "type": "text",
-      "x": 622,
-      "y": 429,
-      "width": 318,
-      "height": 108,
-      "color": "#95723E",
-      "text": "## 代理式广告个性化\n\n输入 → 生成 → 放置 → 影响 → 持续优化  \n[Cloarec 等 · 2026](https://doi.org/10.1080/00913367.2026.2744238)"
-    },
-    {
-      "id": "0000000000000035",
-      "type": "text",
-      "x": -892,
-      "y": 204,
-      "width": 323,
-      "height": 116,
-      "color": "#396A9A",
-      "text": "## 合成广告的影响链\n\n生产呈现 → 识别推断 → 评价行为 → 扩散与社会后果  \n[Sands 等 · 2026.11](https://doi.org/10.1080/02650487.2026.2762680)"
-    },
-    {
-      "id": "0000000000000036",
-      "type": "text",
-      "x": -552,
-      "y": 204,
-      "width": 320,
-      "height": 116,
-      "color": "#95723E",
-      "text": "## 生成式广告测量\n\n行动 → 心智 → 行为 → 财务  \n重释旧指标，提出新指标  \n[Srinivasan 等 · 2026](https://experts.illinois.edu/en/publications/reconceptualizing-advertising-measurement-in-the-age-of-generativ/)"
-    }
-  ],
-  "edges": [
-    {
-      "id": "0000000000000100",
-      "fromNode": "0000000000000001",
-      "fromSide": "top",
-      "fromEnd": "none",
-      "toNode": "0000000000000006",
-      "toSide": "bottom",
-      "toEnd": "arrow",
-      "color": "#64748B"
-    },
-    {
-      "id": "0000000000000101",
-      "fromNode": "0000000000000001",
-      "fromSide": "left",
-      "fromEnd": "none",
-      "toNode": "0000000000000007",
-      "toSide": "right",
-      "toEnd": "arrow",
-      "color": "#64748B"
-    },
-    {
-      "id": "0000000000000102",
-      "fromNode": "0000000000000001",
-      "fromSide": "right",
-      "fromEnd": "none",
-      "toNode": "0000000000000008",
-      "toSide": "left",
-      "toEnd": "arrow",
-      "color": "#64748B"
-    },
-    {
-      "id": "0000000000000103",
-      "fromNode": "0000000000000001",
-      "fromSide": "bottom",
-      "fromEnd": "none",
-      "toNode": "0000000000000009",
-      "toSide": "top",
-      "toEnd": "arrow",
-      "color": "#64748B"
-    },
-    {
-      "id": "0000000000000104",
-      "fromNode": "0000000000000006",
-      "fromSide": "left",
-      "fromEnd": "none",
-      "toNode": "0000000000000003",
-      "toSide": "right",
-      "toEnd": "arrow",
-      "label": "全流程",
-      "color": "#64748B"
-    },
-    {
-      "id": "0000000000000105",
-      "fromNode": "0000000000000006",
-      "fromSide": "top",
-      "fromEnd": "none",
-      "toNode": "0000000000000024",
-      "toSide": "bottom",
-      "toEnd": "arrow",
-      "label": "LLM 应用",
-      "color": "#64748B"
-    },
-    {
-      "id": "0000000000000106",
-      "fromNode": "0000000000000007",
-      "fromSide": "left",
-      "fromEnd": "none",
-      "toNode": "0000000000000027",
-      "toSide": "right",
-      "toEnd": "arrow",
-      "color": "#396A9A"
-    },
-    {
-      "id": "0000000000000107",
-      "fromNode": "0000000000000008",
-      "fromSide": "right",
-      "fromEnd": "none",
-      "toNode": "000000000000000a",
-      "toSide": "left",
-      "toEnd": "arrow",
-      "label": "找候选",
-      "color": "#396A9A"
-    },
-    {
-      "id": "0000000000000108",
-      "fromNode": "0000000000000008",
-      "fromSide": "right",
-      "fromEnd": "none",
-      "toNode": "000000000000000b",
-      "toSide": "left",
-      "toEnd": "arrow",
-      "label": "定展示",
-      "color": "#95723E"
-    },
-    {
-      "id": "0000000000000109",
-      "fromNode": "000000000000000a",
-      "fromSide": "top",
-      "fromEnd": "none",
-      "toNode": "0000000000000028",
-      "toSide": "bottom",
-      "toEnd": "arrow",
-      "color": "#396A9A"
-    },
-    {
-      "id": "000000000000010a",
-      "fromNode": "000000000000000b",
-      "fromSide": "bottom",
-      "fromEnd": "none",
-      "toNode": "000000000000002d",
-      "toSide": "top",
-      "toEnd": "arrow",
-      "color": "#95723E"
-    },
-    {
-      "id": "000000000000010b",
-      "fromNode": "0000000000000009",
-      "fromSide": "left",
-      "fromEnd": "none",
-      "toNode": "0000000000000033",
-      "toSide": "right",
-      "toEnd": "arrow",
-      "color": "#396A9A"
-    },
-    {
-      "id": "000000000000010c",
-      "fromNode": "0000000000000009",
-      "fromSide": "bottom",
-      "fromEnd": "none",
-      "toNode": "0000000000000038",
-      "toSide": "top",
-      "toEnd": "arrow",
-      "color": "#397766"
-    }
-  ]
+	"nodes":[
+		{"id":"0000000000000003","type":"group","x":-908,"y":-522,"width":688,"height":302,"color":"#64748B","label":"广告全流程与研究主题"},
+		{"id":"000000000000002d","type":"group","x":273,"y":274,"width":682,"height":278,"color":"#95723E","label":"竞价与生成式呈现"},
+		{"id":"0000000000000033","type":"group","x":-908,"y":170,"width":691,"height":167,"color":"#396A9A","label":"消费者影响与测量"},
+		{"id":"0000000000000028","type":"group","x":269,"y":-522,"width":687,"height":162,"color":"#396A9A","label":"匹配与排序"},
+		{"id":"0000000000000008","type":"text","text":"# 媒介策划与投放\n\n渠道购买 · 单次投放","x":270,"y":-66,"width":262,"height":98,"color":"#64748B"},
+		{"id":"000000000000000a","type":"text","text":"# 匹配与排序\n\n**已有专题综述**  \nLLM 用于召回、精排、相关性","x":630,"y":-218,"width":310,"height":111,"color":"#396A9A"},
+		{"id":"000000000000001e","type":"text","text":"## AI 广告作业框架\n\n调研 → 策略内容 → 媒介发布 → 评估反馈  \n[Qin 和 Jiang · 2019](https://comm.ecnu.edu.cn/_upload/article/files/f2/ec/9b57b02e4d0c8a5083002edafb47/85782277-75ca-46e3-9677-7e2cf2749990.pdf#page=7)","x":-892,"y":-485,"width":315,"height":111,"color":"#95723E"},
+		{"id":"000000000000001f","type":"text","text":"## 按广告流程归类 AI 研究\n\n调研分析 / 策略创意 / 媒介购买 / 效果评估  \n[Martínez Martínez 等 · 2022](https://nuevaepoca.revistalatinacs.org/index.php/revista/article/download/1693/4416?inline=1)","x":-559,"y":-485,"width":320,"height":111,"color":"#396A9A"},
+		{"id":"0000000000000020","type":"text","text":"## 广告流程 × 技术作用\n\n数据 → 洞察 → 创意 → 投放 → 测量  \n个性化 / 自动化 / 创意增强 / 测量 / 虚实融合 / 伦理  \n[Yazici · 2026](https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2026.1854534/full)","x":-892,"y":-358,"width":315,"height":121,"color":"#95723E"},
+		{"id":"0000000000000021","type":"text","text":"## 按引文聚类\n\nAI 广告创新 / 计算广告 / 程序化广告 / 广告效果  \n[Ford 等 · 2023](https://pureadmin.qub.ac.uk/ws/portalfiles/portal/710246770/AI_advertising_2023.pdf)","x":-559,"y":-358,"width":320,"height":111,"color":"#396A9A"},
+		{"id":"000000000000002a","type":"text","text":"## 广告与内容召回\n\n广告定向 / 自然内容召回  \n倒排、双塔与混合检索  \n[Zhao 等 · 2026](https://zenodo.org/records/20521889)","x":285,"y":-485,"width":317,"height":112,"color":"#396A9A"},
+		{"id":"000000000000002b","type":"text","text":"## 工业排序与 LLM\n\n召回 → 粗排 → 精排 → 重排  \nLLM 专节 · 召回、精排、相关性  \n[Gu、Zou 和 Li · 2026](https://guyulongcs.github.io/files/TOIS2026_DLTR.pdf)","x":624,"y":-485,"width":317,"height":112,"color":"#396A9A"},
+		{"id":"0000000000000001","type":"text","text":"# LLM 改造数字广告\n\n文献截至 2026 年 11 月 30 日","x":-185,"y":-65,"width":370,"height":106,"color":"#64748B"},
+		{"id":"0000000000000006","type":"text","text":"# 调研与洞察\n\n用户需求 · 商业意图  \n**广义 AI 有综述，LLM 研究分散**","x":-142,"y":-271,"width":284,"height":109,"color":"#64748B"},
+		{"id":"0000000000000009","type":"text","text":"# 效果测量与反馈\n\n**消费者影响已有综述**  \n归因与投放反馈证据分散","x":-150,"y":164,"width":300,"height":112,"color":"#95723E"},
+		{"id":"000000000000000b","type":"text","text":"# 分配与呈现\n\n传统竞价已有综述  \n回答内广告有机制框架","x":630,"y":92,"width":310,"height":111,"color":"#95723E"},
+		{"id":"0000000000000038","type":"text","text":"# 拟写主线\n\n### 匹配排序 → 分配呈现 → 测量反馈\n\n比较传统投放与对话广告的**决策变化与效果证据**。","x":-177,"y":380,"width":430,"height":126,"color":"#397766"},
+		{"id":"0000000000000024","type":"text","text":"## LLM 广告能力\n\n创意 / 扩词 / 意图 / 投放自动化  \n能力 → 限制 → 实施  \n[Thomas · 2025](https://wjaets.com/sites/default/files/fulltext_pdf/WJAETS-2025-1025.pdf)","x":-142,"y":-456,"width":284,"height":116,"color":"#64748B"},
+		{"id":"0000000000000031","type":"text","text":"## 赞助影响四层\n\n商品提及 → 措辞与比较 → 行为引导 → 长期偏好  \n[Qiu 和 Mei · 2026](https://arxiv.org/html/2605.18673)","x":288,"y":429,"width":318,"height":108,"color":"#95723E"},
+		{"id":"0000000000000007","type":"text","text":"# 策划与创意\n\n传播策略 · 素材生成  \n**生成创意已有综述**","x":-538,"y":-63,"width":270,"height":109,"color":"#396A9A"},
+		{"id":"0000000000000027","type":"text","text":"## 预测式与生成式 AI\n\n预测式 · 定向、行为预测  \n生成式 · 内容生产、创意增强  \n[Sehgal 等 · 2026](https://journals.sagepub.com/doi/10.1177/09702385261457699)","x":-890,"y":-74,"width":290,"height":111,"color":"#396A9A"},
+		{"id":"000000000000002c","type":"text","text":"## LLM 对话推荐\n\n直接做推荐 / 增强系统 / 辅助评估  \n普通商品与内容推荐  \n[Kim 和 Cho · 2026](https://www.sciencedirect.com/science/article/pii/S0957417426014211)","x":-892,"y":378,"width":315,"height":110,"color":"#64748B"},
+		{"id":"0000000000000032","type":"text","text":"## 代理式广告个性化\n\n输入 → 生成 → 放置 → 影响 → 持续优化  \n[Cloarec 等 · 2026](https://doi.org/10.1080/00913367.2026.2744238)","x":622,"y":429,"width":318,"height":108,"color":"#95723E"},
+		{"id":"0000000000000035","type":"text","text":"## 合成广告的影响链\n\n生产呈现 → 识别推断 → 评价行为 → 扩散与社会后果  \n[Sands 等 · 2026.11](https://doi.org/10.1080/02650487.2026.2762680)","x":-892,"y":204,"width":323,"height":116,"color":"#396A9A"},
+		{"id":"0000000000000036","type":"text","text":"## 生成式广告测量\n\n行动 → 心智 → 行为 → 财务  \n重释旧指标，提出新指标  \n[Srinivasan 等 · 2026](https://experts.illinois.edu/en/publications/reconceptualizing-advertising-measurement-in-the-age-of-generativ/)","x":-552,"y":204,"width":320,"height":116,"color":"#95723E"},
+		{"id":"000000000000002f","type":"text","text":"## 自动出价与拍卖\n\n出价算法 → 均衡与效率 → 拍卖设计  \n[Aggarwal 等 · 2024 首稿](https://arxiv.org/html/2408.07685)","x":288,"y":308,"width":318,"height":106,"color":"#396A9A"},
+		{"id":"0000000000000030","type":"text","text":"## 回答内广告机制\n\n回答改写 → 出价 → 预测 → 拍卖  \n[Feizi 等 · 2025](https://www.sigecom.org/exchanges/volume_22/2/FEIZI.pdf#page=5)","x":623,"y":308,"width":318,"height":106,"color":"#95723E"}
+	],
+	"edges":[
+		{"id":"0000000000000100","fromNode":"0000000000000001","fromSide":"top","toNode":"0000000000000006","toSide":"bottom","color":"#64748B"},
+		{"id":"0000000000000101","fromNode":"0000000000000001","fromSide":"left","toNode":"0000000000000007","toSide":"right","color":"#64748B"},
+		{"id":"0000000000000102","fromNode":"0000000000000001","fromSide":"right","toNode":"0000000000000008","toSide":"left","color":"#64748B"},
+		{"id":"0000000000000103","fromNode":"0000000000000001","fromSide":"bottom","toNode":"0000000000000009","toSide":"top","color":"#64748B"},
+		{"id":"0000000000000104","fromNode":"0000000000000006","fromSide":"left","toNode":"0000000000000003","toSide":"right","color":"#64748B","label":"全流程"},
+		{"id":"0000000000000105","fromNode":"0000000000000006","fromSide":"top","toNode":"0000000000000024","toSide":"bottom","color":"#64748B","label":"LLM 应用"},
+		{"id":"0000000000000106","fromNode":"0000000000000007","fromSide":"left","toNode":"0000000000000027","toSide":"right","color":"#396A9A"},
+		{"id":"0000000000000107","fromNode":"0000000000000008","fromSide":"right","toNode":"000000000000000a","toSide":"left","color":"#396A9A","label":"找候选"},
+		{"id":"0000000000000108","fromNode":"0000000000000008","fromSide":"right","toNode":"000000000000000b","toSide":"left","color":"#95723E","label":"定展示"},
+		{"id":"0000000000000109","fromNode":"000000000000000a","fromSide":"top","toNode":"0000000000000028","toSide":"bottom","color":"#396A9A"},
+		{"id":"000000000000010a","fromNode":"000000000000000b","fromSide":"bottom","toNode":"000000000000002d","toSide":"top","color":"#95723E"},
+		{"id":"000000000000010b","fromNode":"0000000000000009","fromSide":"left","toNode":"0000000000000033","toSide":"right","color":"#396A9A"},
+		{"id":"000000000000010c","fromNode":"0000000000000009","fromSide":"bottom","toNode":"0000000000000038","toSide":"top","color":"#397766"}
+	]
 }

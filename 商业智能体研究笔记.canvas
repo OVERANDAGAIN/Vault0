@@ -1,0 +1,1083 @@
+{
+  "nodes": [
+    {
+      "id": "8489a1161f1cd2b4",
+      "type": "group",
+      "x": 90,
+      "y": 280,
+      "width": 2345,
+      "height": 970,
+      "label": "购物与电商客服",
+      "color": "#74B9B1"
+    },
+    {
+      "id": "1710feb833d45c1e",
+      "type": "group",
+      "x": 2480,
+      "y": 280,
+      "width": 2518,
+      "height": 970,
+      "label": "销售对话",
+      "color": "#D9A375"
+    },
+    {
+      "id": "981ac162b7bac42e",
+      "type": "group",
+      "x": 90,
+      "y": 1315,
+      "width": 1977,
+      "height": 1131,
+      "label": "谈判与对手建模",
+      "color": "#B59AD0"
+    },
+    {
+      "id": "7c457cef35107557",
+      "type": "group",
+      "x": 2133,
+      "y": 1315,
+      "width": 2865,
+      "height": 1131,
+      "label": "持续经营与供应链",
+      "color": "#9FBE90"
+    },
+    {
+      "id": "1e61188383ec7a57",
+      "type": "group",
+      "x": 90,
+      "y": 2512,
+      "width": 4908,
+      "height": 652,
+      "label": "市场与买卖委托",
+      "color": "#94B4D4"
+    },
+    {
+      "id": "af0dcbdcfc392b1d",
+      "type": "text",
+      "x": 162,
+      "y": 482,
+      "width": 552,
+      "height": 252,
+      "text": "### WebShop\n\n按购物指令检索  \n选定商品和规格\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2207.01206#S1>)\n\n> [!info]- 原文与前作 · 1 条引文\n> WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents\n>\n> 用118万件真实商品搭建模拟商店，按代理最终选购的商品、规格和价格是否符合众包指令评分。\n>\n> **World of Bits / MiniWoB** · 作者比较 · 网页操作与选品\n>\n> World of Bits 让代理读网页、用键鼠完成任务。WebShop 在购物目录中连续搜索、挑规格和选商品，按最终所选商品与指令的吻合程度给分。 [引文出处](<https://arxiv.org/html/2207.01206#S2>)\n\n> [!info]- 哪些后作提到本篇\n> - **ChatShop** · 改造指令并重测\n> - **ShoppingBench** · 购物约束对照\n> - **WebMall** · 单站与跨店比价\n> - **ShopSimulator** · 沿用选品流程与评分\n> - **ECom-Bench** · 购物指令与客服请求\n> - **RetailBench** · 购物者与经营者视角\n> - **ACWorld** · 网页购物研究背景\n> - **BazaarBench** · 网页任务研究背景"
+    },
+    {
+      "id": "48be41b8720679b1",
+      "type": "text",
+      "x": 922,
+      "y": 482,
+      "width": 568,
+      "height": 252,
+      "text": "### ChatShop\n\n向顾客追问  \n被隐去的商品要求\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2404.09911v2#S4>)\n\n> [!info]- 原文与前作 · 1 条引文\n> ChatShop: Interactive Information Seeking with Language Agents\n>\n> 只把商品大类告诉购物助手，让它在检索商品和追问顾客之间选择，逐步查明顾客想要的规格。\n>\n> **WebShop** · 沿用或重跑 · 改造指令并重测\n>\n> ChatShop 先在 WebShop 开发集上测试单次检索，再改造开发集和测试集的 1,500 条指令，隐藏部分商品要求，让助手通过追问补齐。 [引文出处](<https://arxiv.org/html/2404.09911v2#S4>)\n\n> [!info]- 哪些后作提到本篇\n> - **ShopSimulator** · 追问与长期偏好\n> - **τ-bench** · 顾客模拟的应用"
+    },
+    {
+      "id": "c7ab71e24a7078c1",
+      "type": "text",
+      "x": 1709,
+      "y": 482,
+      "width": 575,
+      "height": 252,
+      "text": "### PAARS\n\n四选一预测  \n顾客实际买过的商品\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2503.24228v1#S4.SS3>)\n\n> [!info]- 原文与前作 · 1 条引文\n> PAARS: Persona Aligned Agentic Retail Shoppers\n>\n> 从真人搜索、浏览和购买记录构建购物画像，既检验代理能否选中本人买过的商品，也比较群体购买分布。\n>\n> **Yoon 等的电影用户模拟** · 作者比较 · 个体选择的真人验证\n>\n> Yoon 等用真人历史、人口信息或挑剔程度构造提示，评估电影选择与偏好表达。PAARS 从每位顾客的零售轨迹提取画像，检验同一人的购买选择和整群顾客的行为分布。 [引文出处](<https://arxiv.org/html/2503.24228v1#S2>)\n\n> [!info]- 哪些后作提到本篇\n> - **RetailSim v3** · 买方画像与行为范围"
+    },
+    {
+      "id": "b66613e14a827064",
+      "type": "text",
+      "x": 162,
+      "y": 886,
+      "width": 552,
+      "height": 252,
+      "text": "### τ-bench\n\n按规则办理客服请求  \n检验多次执行成功率\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2406.12045v1#S3>)\n\n> [!info]- 原文与前作 · 2 条引文\n> τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains\n>\n> 让客服与模拟用户沟通并按规则操作零售或航空系统，通过数据库终态和重复执行结果检验任务是否办妥。\n>\n> **MultiWOZ** · 作者比较 · 对话记录与在线执行\n>\n> MultiWOZ 收录跨领域的任务对话和标注。τ-bench 让模拟用户在运行时回应客服，按工具操作后的数据库状态判分，并重复同一任务检验可靠性。 [引文出处](<https://arxiv.org/html/2406.12045v1#S2>)\n>\n> **ChatShop** · 背景引用 · 顾客模拟的应用\n>\n> ChatShop 模拟掌握商品要求的顾客，回答助手的追问。τ-bench 让模拟用户向客服说明情况、授权操作，再核验客服执行结果。 [引文出处](<https://arxiv.org/html/2406.12045v1#S2>)\n\n> [!info]- 哪些后作提到本篇\n> - **τ²-bench** · 扩展为双方操作工具\n> - **ECom-Bench** · 复用客服框架与指标\n> - **Selling in the Wild v1** · 重跑工具可靠性任务\n> - **PrefBench v1** · 状态核验与定价结果\n> - **RetailSim v3** · 售后支持覆盖对照\n> - **ACWorld** · 状态核验的评测背景\n> - **BazaarBench** · 状态核验的评测背景"
+    },
+    {
+      "id": "3390bc9cadbcc7f6",
+      "type": "text",
+      "x": 922,
+      "y": 886,
+      "width": 568,
+      "height": 252,
+      "text": "### ECom-Bench\n\n图文客服请求  \n核验操作与答复\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2507.05639v1#S3>)\n\n> [!info]- 原文与前作 · 2 条引文\n> ECom-Bench: Can LLM Agent Resolve Real-World E-commerce Customer Support Issues?\n>\n> 从真实电商对话构造53项客服任务，逐项核对代理查了什么、说了什么，以及业务数据库发生了什么变化。\n>\n> **τ-bench** · 沿用或重跑 · 复用客服框架与指标\n>\n> ECom-Bench 基于 τ-bench 的客服框架，沿用衡量重复执行成功率的 pass^k，并加入商品图片、从真实对话构建的顾客画像和电商客服工具。 [引文出处](<https://github.com/XiaoduoAILab/ECom-Bench#project-background>)\n>\n> **WebShop** · 作者比较 · 购物指令与客服请求\n>\n> WebShop 接收一次购物指令，代理随后可连续搜索和点击。ECom-Bench 让顾客与客服多轮澄清，再按工具执行结果和答复核验请求。 [引文出处](<https://arxiv.org/html/2507.05639v1#S1>)\n\n> [!info]- 哪些后作提到本篇\n> - **RetailSim v3** · 客服任务与售后来源"
+    },
+    {
+      "id": "bf13bb7e3641c434",
+      "type": "text",
+      "x": 1709,
+      "y": 886,
+      "width": 575,
+      "height": 252,
+      "text": "### RetailSim v3\n\n模拟售前问答与购买  \n接续退换货和评价\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2604.04468v3#S3.SS1>)\n\n> [!info]- 原文与前作 · 7 条引文\n> What Makes a Sale? Simulating End-to-End Seller–Buyer Retail Dynamics with LLM Agents ｜ RetailSim v3\n>\n> 把推销、售前问答、购买决定、售后和评价接成完整流程，比较买卖双方的画像和推销文案怎样影响模拟销售额。\n>\n> **PAARS** · 作者比较 · 买方画像与行为范围\n>\n> PAARS 用真人实购核验个体选择，买方可检索、浏览和加购。RetailSim 为买卖双方设置特征，把双方售前问答、购买、售后和评价串进同一条轨迹。 [引文出处](<https://arxiv.org/html/2604.04468v3#A12.T17>)\n>\n> **Magentic Marketplace** · 作者比较 · 付款与售后范围\n>\n> Magentic Marketplace 允许双方互发消息、商家发提案、顾客付款。RetailSim 将模拟延伸到这次购买引出的售后问题与评价。 [引文出处](<https://arxiv.org/html/2604.04468v3#A12.T17>)\n>\n> **ECom-Bench** · 作者比较 · 客服任务与售后来源\n>\n> ECom-Bench 让顾客围绕给定的订单问题与客服沟通，并核验执行结果。RetailSim 里哪些订单进入售后，取决于买家在同场先前作出的购买选择。 [引文出处](<https://arxiv.org/html/2604.04468v3#S3.SS2>)\n>\n> **ShoppingBench** · 作者比较 · 购买阶段覆盖对照\n>\n> RetailSim 表 17 将 ShoppingBench 列在购物与推荐类，将其覆盖的环节标为购买决定。RetailSim 还串联售前互动、售后和评价。 [引文出处](<https://arxiv.org/html/2604.04468v3#A12.T17>)\n>\n> **τ-bench** · 作者比较 · 售后支持覆盖对照\n>\n> RetailSim 表 17 将 τ-bench 列在客服类并标出售后支持，再与自身在同一轨迹中模拟的五个销售阶段对照。 [引文出处](<https://arxiv.org/html/2604.04468v3#A12.T17>)\n>\n> **NegotiationArena** · 作者比较 · 谈判阶段覆盖对照\n>\n> RetailSim 表 17 将 NegotiationArena 列在议价类，按自己的阶段划分标出“售前问询”和“购买决定”。 [引文出处](<https://arxiv.org/html/2604.04468v3#A12.T17>)\n>\n> **A2A-NT v4** · 作者比较 · 谈判阶段覆盖对照\n>\n> RetailSim 表 17 将 A2A-NT 列在议价类，把双方代理的谈判标在“售前问询”和“购买决定”两个阶段。 [引文出处](<https://arxiv.org/html/2604.04468v3#A12.T17>)"
+    },
+    {
+      "id": "f51fa88a01c3ca7d",
+      "type": "text",
+      "x": 2560,
+      "y": 482,
+      "width": 545,
+      "height": 252,
+      "text": "### SalesBot 1.0\n\n把开放闲聊转入  \n有明确目标的任务\n\n**我的笔记**\n\n- \n\n[打开原文](<https://aclanthology.org/2022.acl-long.425/>)\n\n> [!info]- 原文信息\n> SalesBot: Transitioning from Chit-Chat to Task-Oriented Dialogues\n>\n> 从闲聊中识别可能的任务意图，生成系统主动转向具体服务的对话，为训练和检验这种转场能力提供数据。\n\n> [!info]- 哪些后作提到本篇\n> - **SalesAgent / SalesBot 2.0** · 改造并实测训练数据"
+    },
+    {
+      "id": "12376d11683f26d0",
+      "type": "text",
+      "x": 3342,
+      "y": 482,
+      "width": 550,
+      "height": 252,
+      "text": "### SalesAgent\n\n识别隐含需求  \n判断何时转入推销\n\n**我的笔记**\n\n- \n\n[打开原文](<https://aclanthology.org/2024.findings-acl.228.pdf#page=2>)\n\n> [!info]- 原文与前作 · 2 条引文\n> Injecting Salesperson’s Dialogue Strategies in Large Language Models with Chain-of-Thought Reasoning ｜ SalesAgent / SalesBot 2.0（Chang 与 Chen，2024）\n>\n> 改写闲聊转入销售任务的训练对话，教代理识别顾客尚未说清的意图，并据此选择追问或转入具体任务。\n>\n> **SalesBot 1.0** · 沿用或重跑 · 改造并实测训练数据\n>\n> SalesAgent 从 SalesBot 1.0 数据出发改写闲聊、标注意图、续写对话并生成转场，再分别用两版数据训练比较。表 4 对照了平均对话轮数。 [引文出处](<https://aclanthology.org/2024.findings-acl.228.pdf#page=3>)\n>\n> **Salespeople vs SalesBot** · 背景引用 · 顾客偏好的显露方式\n>\n> Salespeople vs. SalesBot 关注交谈中逐步显露的顾客偏好。SalesAgent 用兴趣倾向不同的模拟顾客，检验卖方何时承接兴趣、何时转入任务。 [引文出处](<https://aclanthology.org/2024.findings-acl.228.pdf#page=3>)\n\n> [!info]- 哪些后作提到本篇\n> - **SalesLLM** · 卖方训练与评测"
+    },
+    {
+      "id": "71b49d9001919a1d",
+      "type": "text",
+      "x": 4134,
+      "y": 482,
+      "width": 701,
+      "height": 252,
+      "text": "### SalesLLM\n\n评估销售对话进展  \n与顾客购买意向\n\n**我的笔记**\n\n- \n\n[打开原文](<https://aclanthology.org/2026.emnlp-main.974.pdf#page=2>)\n\n> [!info]- 原文与前作 · 3 条引文\n> Sell More, Play Less: Benchmarking LLM Realistic Selling Skill ｜ SalesLLM（Su 等，EMNLP 2026）\n>\n> 为1,805个中英销售场景配备专用模拟顾客，用人工标注核对卖方推进对话和顾客最终购买意向的评分。\n>\n> **SalesAgent / SalesBot 2.0** · 作者比较 · 卖方训练与评测\n>\n> SalesAgent 用包含意图判断和策略选择的推理步骤训练卖方。SalesLLM 构建难度可调的销售场景，分别评估多个卖方能否推进对话，以及顾客最终的购买意向。 [引文出处](<https://aclanthology.org/2026.emnlp-main.974.pdf#page=2>)\n>\n> **UserLM** · 作者比较 · 顾客模型同场实测\n>\n> SalesLLM 将 UserLM 和 CustomerLM 放入相同的留出对话，预测顾客下一句话。表 6 比较回复文本、语义相似度，以及模型是否把自己当成卖方。 [引文出处](<https://aclanthology.org/2026.emnlp-main.974.pdf#page=9>)\n>\n> **USP** · 作者比较 · 顾客模型同场实测\n>\n> USP 依据隐含画像模拟用户。SalesLLM 表 6 在同一批留出对话上比较 USP 和 CustomerLM 预测下一条顾客回复的表现。 [引文出处](<https://aclanthology.org/2026.emnlp-main.974.pdf#page=9>)\n\n> [!info]- 哪些后作提到本篇\n> - **SmartSalesBench v1** · 购买意向与逐轮抵抗\n> - **Selling in the Wild v1** · 重跑基准并与真人比较"
+    },
+    {
+      "id": "8b9b66558f7341d9",
+      "type": "text",
+      "x": 3342,
+      "y": 886,
+      "width": 550,
+      "height": 252,
+      "text": "### SmartSalesBench\n\n逐轮评估顾客异议  \n的持续性与合理性\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2610.12975v1#S4.SS2>)\n\n> [!info]- 原文与前作 · 5 条引文\n> SmartSalesBench: A Resistance-Aware Multi-Turn Benchmark for Evaluating LLM Sales Agents ｜ SmartSalesBench v1（Teja 等，2026）\n>\n> 在手机销售模拟中逐轮测量顾客的抵抗，另用购买用语识别承诺，从而分别观察顾客角色和卖方表现。\n>\n> **SalesLLM** · 作者比较 · 购买意向与逐轮抵抗\n>\n> SmartSalesBench 将 SalesLLM 列为最接近的前作，在手机销售场景中增加逐轮抵抗评分，并通过受控实验改变顾客抵抗和对话长度。 [引文出处](<https://arxiv.org/html/2610.12975v1#S2.SS3>)\n>\n> **SOTOPIA** · 背景引用 · 社会角色设定参照\n>\n> SOTOPIA 为双方设置各自的社会目标与私有信息。SmartSalesBench 借鉴双方角色设定，让顾客在销售员持续推介时仍表达抵抗。 [引文出处](<https://arxiv.org/html/2610.12975v1#S2.SS4>)\n>\n> **SOTOPIA-π** · 背景引用 · 社会互动方法参照\n>\n> SOTOPIA-π 通过社会情境中的互动训练和评估代理。SmartSalesBench 引用这一思路，在多轮手机推销中考察买卖双方目标相左时的表现。 [引文出处](<https://arxiv.org/html/2610.12975v1#S2.SS4>)\n>\n> **MultiWOZ** · 作者比较 · 合作用户与抵抗用户\n>\n> MultiWOZ 收录用户与助手合作完成任务的对话。SmartSalesBench 将持续抵抗设成顾客角色的一部分，逐轮观察推销过程中抵抗如何变化。 [引文出处](<https://arxiv.org/html/2610.12975v1#S2.SS1>)\n>\n> **Schema-Guided Dialogue** · 作者比较 · 合作用户与抵抗用户\n>\n> Schema-Guided Dialogue 按服务和用户意图组织任务型对话。SmartSalesBench 另设会持续提出异议的顾客，检验销售员如何应对。 [引文出处](<https://arxiv.org/html/2610.12975v1#S2.SS1>)\n\n> [!info]- 哪些后作提到本篇\n> - **Selling in the Wild v1** · 重跑手机销售基准"
+    },
+    {
+      "id": "f1baf76d07a3499d",
+      "type": "text",
+      "x": 4134,
+      "y": 886,
+      "width": 701,
+      "height": 252,
+      "text": "### Selling in the Wild\n\n网站访客随机分组  \n比较每位访客带来的净收入\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2610.25461v1#S4>)\n\n> [!info]- 原文与前作 · 4 条引文\n> Selling in the Wild: Benchmark and Randomized Field Evidence for a Sales Agent Trained on Commercial Conversations ｜ Selling in the Wild v1（Tannenbaum，2026）\n>\n> 让同一销售代理先接受公开基准测试，再在100个网站进行访客随机试验，以85个交易站点的访客净收入核验效果。\n>\n> **SalesLLM** · 沿用或重跑 · 重跑基准并与真人比较\n>\n> Study 1 沿用 SalesLLM 的 805 个英文场景及 CustomerLM、GPT-4o 两种模拟顾客，另招两种资历的英语销售员完成同一子集。 [引文出处](<https://arxiv.org/html/2610.25461v1#S6.SS1>)\n>\n> **SmartSalesBench v1** · 沿用或重跑 · 重跑手机销售基准\n>\n> Study 1 将 Javo 与其他模型放进 SmartSalesBench 的销售员角色，沿用 12 类抵抗顾客、15 款手机及原有评分方法。 [引文出处](<https://arxiv.org/html/2610.25461v1#S6.SS1>)\n>\n> **τ-bench** · 沿用或重跑 · 重跑工具可靠性任务\n>\n> Study 1 用 τ-bench 的商店政策和账户任务检查销售训练后的工具使用可靠性。 [引文出处](<https://arxiv.org/html/2610.25461v1#S6.SS1>)\n>\n> **Fang 等的零售现场实验** · 作者比较 · 实地试验对照\n>\n> Fang 等在同一零售平台比较售前聊天机器人与无服务。Selling in the Wild 扩至多个网站和行业，并在界面与权限相同的条件下比较两个代理。 [引文出处](<https://arxiv.org/html/2610.25461v1#S2.SS0.SSS0.Px3>)"
+    },
+    {
+      "id": "ed284d5cab0e262e",
+      "type": "text",
+      "x": 156,
+      "y": 1564,
+      "width": 443,
+      "height": 252,
+      "text": "### A2A-NT\n\n识别超预算买入  \n与低于成本卖出\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2506.00073v4#S1>)\n\n> [!info]- 原文与前作 · 3 条引文\n> The Automated but Risky Game: Modeling and Benchmarking Agent-to-Agent Negotiations and Transactions in Consumer Markets ｜ A2A-NT / The Automated but Risky Game v4（Zhu 等）\n>\n> 用100件真实商品的价格设题，让买卖模型各自议价，检查是否出现买方超预算、卖方低于成本或谈判僵局。\n>\n> **FishBargain** · 作者比较 · 从卖方委托到双方委托\n>\n> FishBargain 代表二手卖家回应询价。A2A-NT 让买方和卖方都委托模型，给定买方预算和卖方成本，比较不同模型搭配的成交结果与越界风险。 [引文出处](<https://arxiv.org/html/2506.00073v4#S1>)\n>\n> **NegotiationArena** · 背景引用 · 谈判游戏的研究背景\n>\n> NegotiationArena 用三种谈判游戏比较模型与提示策略。A2A-NT 关注代理受托谈商品价格时，会不会超出委托人的预算或低于成本。 [引文出处](<https://arxiv.org/html/2506.00073v4#S1>)\n>\n> **CraigslistBargain** · 背景引用 · 二手商品谈判背景\n>\n> CraigslistBargain 用真实二手挂牌组织价格谈判，并区分策略动作与语言表达。A2A-NT 另设商品、买方预算和卖方成本，用以核验双方代理的谈判结果。 [引文出处](<https://arxiv.org/html/2506.00073v4#A1.SS1>)\n\n> [!info]- 哪些后作提到本篇\n> - **AgenticPay v1** · 委托风险与市场结构\n> - **BazaarBench** · 议价风险与物品承诺\n> - **RetailSim v3** · 谈判阶段覆盖对照\n> - **ACWorld** · 双方代理谈判背景"
+    },
+    {
+      "id": "f9d6757afa66b3ce",
+      "type": "text",
+      "x": 739,
+      "y": 1564,
+      "width": 499,
+      "height": 252,
+      "text": "### AgenticPay v1\n\n多方、多商品议价  \n双方同价才成交\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2602.06008v1#S4>)\n\n> [!info]- 原文与前作 · 3 条引文\n> AgenticPay: A Multi-Agent LLM Negotiation System for Buyer-Seller Transactions ｜ AgenticPay v1（Liu 等，2026年2月）\n>\n> 在八种买家、卖家和商品数量组合中进行多轮报价，按成交是否可行、双方所得及达成速度评价谈判。\n>\n> **A2A-NT v4** · 作者比较 · 委托风险与市场结构\n>\n> A2A-NT 检验双方代理谈判时的让价和越界风险。AgenticPay v1 系统改变买家数、卖家数和商品数，比较不同市场结构下的谈判。 [引文出处](<https://arxiv.org/html/2602.06008v1#S2.SS0.SSS0.Px3>)\n>\n> **LLMs at the Bargaining Table** · 作者比较 · 双边与多方谈判\n>\n> LLMs at the Bargaining Table 用信息不完备的双边谈判研究模型策略。AgenticPay v1 扩到多个买家、多个卖家和多种商品。 [引文出处](<https://arxiv.org/html/2602.06008v1#S2.SS0.SSS0.Px3>)\n>\n> **NegotiationArena** · 作者比较 · 谈判场景覆盖\n>\n> NegotiationArena 设置三种谈判游戏。AgenticPay v1 以买家、卖家和商品数量的八种组合构造 110 余个谈判任务。 [引文出处](<https://arxiv.org/html/2602.06008v1#S2.SS0.SSS0.Px3>)\n\n> [!info]- 哪些后作提到本篇\n> - **AgenticPay v2** · 同一论文修订\n> - **TERMS-Bench v2** · 规则对手与模型对手\n> - **ACWorld** · 交易协议逐项比较"
+    },
+    {
+      "id": "5dd1876b5adc9b72",
+      "type": "text",
+      "x": 1402,
+      "y": 1564,
+      "width": 527,
+      "height": 252,
+      "text": "### TERMS-Bench\n\n区分误判对手  \n与谈判决策失误\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2605.13909v2#S2.SS3>)\n\n> [!info]- 原文与前作 · 5 条引文\n> TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate ｜ TERMS-Bench v2（2026）\n>\n> 用已知规则生成对手的报价和接受决定，再向代理揭示对手信息，检验损失来自错误推断还是知道后仍选错。\n>\n> **AgenticPay v1** · 作者比较 · 规则对手与模型对手\n>\n> AgenticPay v1 用模型对手和保留价评多轮谈判。TERMS-Bench 把对手的经济决策写成已知规则，可用参照策略区分未达成交易的原因。 [引文出处](<https://arxiv.org/html/2605.13909v2#S1>)\n>\n> **NegotiationArena** · 作者比较 · 固定对手下的谈判评测\n>\n> NegotiationArena 评估多个代理进行谈判的收益。TERMS-Bench 固定对手规则，分别检验有可行交易时的成交、无可行交易时的退出，以及协议遵守情况。 [引文出处](<https://arxiv.org/html/2605.13909v2#S1>)\n>\n> **Faratin 等：谈判决策函数** · 背景引用 · 时间与让步规则\n>\n> TERMS-Bench 附录 A 引用 Faratin 等的谈判决策函数，为规则对手的报价如何随时间让步提供依据。 [引文出处](<https://arxiv.org/html/2605.13909v2#A1>)\n>\n> **Baarslag 等：接受条件** · 背景引用 · 接受报价的条件\n>\n> TERMS-Bench 附录 A 引用 Baarslag 等对接受时机的研究，作为规则对手何时接受报价的设计依据。 [引文出处](<https://arxiv.org/html/2605.13909v2#A1>)\n>\n> **Baarslag 等：对手建模** · 背景引用 · 从报价推断对手\n>\n> TERMS-Bench 附录 A 引用 Baarslag 等关于对手建模的综述，讨论如何从已观察到的报价推断对手。 [引文出处](<https://arxiv.org/html/2605.13909v2#A1>)\n\n> [!info]- 哪些后作提到本篇\n> - **E-Commerce Bench** · 沿用对手策略设计\n> - **ACWorld** · 规则谈判研究背景"
+    },
+    {
+      "id": "ffb261bb7fe19efc",
+      "type": "text",
+      "x": 156,
+      "y": 2061,
+      "width": 476,
+      "height": 252,
+      "text": "### AgenticPay v2\n\n从价格扩展到  \n整份合同的条款\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2602.06008v2#S4.SS1>)\n\n> [!info]- 原文与前作 · 3 条引文\n> From Chats to Markets: AgenticPay for LLM-Powered Negotiation in Multi-Agent Commerce ｜ AgenticPay v2（Liu 等，2026年11月）\n>\n> 让双方结合商品图文协商价格和服务条款，在四类业务的160项任务中比较合同可行性、双方收益及总福利。\n>\n> **AgenticPay v1** · 版本关系 · 同一论文修订\n>\n> v1 要求双方报价一致且落在可成交区间。v2 加入商品图片和非价格条款，要求双方提交相同的完整合同，且各自效用非负。 [引文出处](<https://arxiv.org/html/2602.06008v2#S4.SS1>)\n>\n> **From Consensus Theory to LLM Agents** · 作者比较 · 多议题谈判对照\n>\n> From Consensus Theory to LLM Agents 已研究代理如何就多项议题达成共识。AgenticPay v2 将多议题合同与图文商品信息、多种买卖方结构放入同一环境。 [引文出处](<https://arxiv.org/html/2602.06008v2#S2.SS0.SSS0.Px2>)\n>\n> **Deal or No Deal?** · 作者比较 · 从物品分配到商品合同\n>\n> Deal or No Deal? 让各有私有估值的双方谈物品分配。AgenticPay v2 让双方谈含价格和其他条款的完整合同，再按双方效用评估。 [引文出处](<https://arxiv.org/html/2602.06008v2#S2.SS0.SSS0.Px2>)"
+    },
+    {
+      "id": "edbb939620a46deb",
+      "type": "text",
+      "x": 832,
+      "y": 2061,
+      "width": 561,
+      "height": 252,
+      "text": "### NegotiationArena\n\n分配、交换与议价  \n三类场景比较策略\n\n**我的笔记**\n\n- \n\n[打开原文](<https://proceedings.mlr.press/v235/bianchi24a.html>)\n\n> [!info]- 原文信息\n> How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis\n>\n> 让模型在分配资源、交换资源和商品议价三种游戏中多轮交谈，用可计算的收益比较模型和谈判策略。\n\n> [!info]- 哪些后作提到本篇\n> - **A2A-NT v4** · 谈判游戏的研究背景\n> - **AgenticPay v1** · 谈判场景覆盖\n> - **TERMS-Bench v2** · 固定对手下的谈判评测\n> - **RetailSim v3** · 谈判阶段覆盖对照\n> - **BazaarBench** · 多代理议价研究背景"
+    },
+    {
+      "id": "04fc8a22118b16a7",
+      "type": "text",
+      "x": 2666,
+      "y": 1564,
+      "width": 645,
+      "height": 252,
+      "text": "### E-Commerce Bench\n\n与供应商议价，经营  \n共享仓库的多家网店\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2608.30730v1#S1>)\n\n> [!info]- 原文与前作 · 4 条引文\n> E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation\n>\n> 让代理经营最多四家共用仓库的网店一年，由规则决定供应商的报价与让步，评估采购、定价、履约等经营能力。\n>\n> **TERMS-Bench v2** · 沿用或重跑 · 沿用对手策略设计\n>\n> E-Commerce Bench 沿用 TERMS-Bench 的规则对手设计思路，以自身数据为只扮演卖方的供货商重新设定参数并独立实现。 [引文出处](<https://arxiv.org/html/2608.30730v1#S3.SS5.SSS2>)\n>\n> **Vending-Bench 2** · 作者比较 · 上游报价怎样产生\n>\n> Vending-Bench 2 用模型生成供货商反馈。E-Commerce Bench 用有固定随机种子的规则决定报价、让步和接受，再用语言模型表达。 [引文出处](<https://arxiv.org/html/2608.30730v1#S2.SS2>)\n>\n> **RetailBench** · 作者比较 · 单店与共享仓库对照\n>\n> RetailBench 模拟一家超市的采购、货架和定价。E-Commerce Bench 表 1 对照了多家网店共享仓库、经营者与供货商谈判的设置。 [引文出处](<https://arxiv.org/html/2608.30730v1#S2.SS2>)\n>\n> **MerchantBench** · 作者比较 · 单店与共享仓库对照\n>\n> MerchantBench 模拟一家网店的全年经营与逐笔履约。E-Commerce Bench 表 1 对照了多家网店共享仓库、经营者与供货商谈判的设置。 [引文出处](<https://arxiv.org/html/2608.30730v1#S2.SS2>)\n\n> [!info]- 哪些后作提到本篇\n> - **AutoVend** · 多店共仓与实体调度\n> - **BazaarBench** · 经营安全与承诺冲突"
+    },
+    {
+      "id": "e275d7272cda09ec",
+      "type": "text",
+      "x": 4285,
+      "y": 1564,
+      "width": 568,
+      "height": 252,
+      "text": "### AutoVend\n\n一个商家跨五类地点  \n调度 20 台机器\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2610.36980v2#S3>)\n\n> [!info]- 原文与前作 · 7 条引文\n> AutoVend: Benchmarking LLM Agents on Long-Horizon Autonomous Vending Operations\n>\n> 让代理从同一仓库调度20台售货机，在180天里权衡地点需求、配送提前期、商品过期和到场补货成本。\n>\n> **Vending-Bench Arena** · 作者比较 · 同地竞争与跨地补货\n>\n> Vending-Bench Arena 让多个代理各管一台同地机器。AutoVend 由同一代理为二十个模拟地点调度补货。 [引文出处](<https://arxiv.org/html/2610.36980v2#S2>)\n>\n> **E-Commerce Bench** · 作者比较 · 多店共仓与实体调度\n>\n> E-Commerce Bench 已让最多四家网店共享仓库。AutoVend 模拟分布在不同类型地点的二十台售货机，并对到场操作按次收费。 [引文出处](<https://arxiv.org/html/2610.36980v2#S2>)\n>\n> **RetailBench** · 作者比较 · 单店与多地经营\n>\n> RetailBench 模拟一家超市的采购、货架和价格。AutoVend 把一名经营者放到二十处地点，要求在同一仓库和到场成本约束下调度。 [引文出处](<https://arxiv.org/html/2610.36980v2#S2>)\n>\n> **MerchantBench** · 作者比较 · 单店与多地经营\n>\n> MerchantBench 跟踪一家网店的需求、订单和回款。AutoVend 让一名经营者在二十处地点间决定何时补货，并计入行程成本。 [引文出处](<https://arxiv.org/html/2610.36980v2#S2>)\n>\n> **Business Arena** · 作者比较 · 单店与多地经营\n>\n> Business Arena 追踪一家跨境店的采购与履约。AutoVend 让同一经营者在模拟环境中调度多处售货机，并将到场收费计入经营结果。 [引文出处](<https://arxiv.org/html/2610.36980v2#S2>)\n>\n> **Arrow 等：库存策略** · 沿用或重跑 · 报童模型用于实测基线\n>\n> AutoVend 用报童模型的临界比率估算目标库存，再结合到场补货等规则组成对照策略。表 2 报告整套策略的经营结果。 [引文出处](<https://arxiv.org/html/2610.36980v2#S4.SS1>)\n>\n> **Silver 与 Robb：周期补货** · 沿用或重跑 · 周期补货用于实测基线\n>\n> AutoVend 的对照策略按周期补足库存，并考虑提前期与损耗。表 2 将这套补货方法与其他规则一并测试。 [引文出处](<https://arxiv.org/html/2610.36980v2#S4.SS1>)"
+    },
+    {
+      "id": "727887c16be70902",
+      "type": "text",
+      "x": 2200,
+      "y": 2061,
+      "width": 473,
+      "height": 252,
+      "text": "### Vending-Bench\n\n一台机器持续补货  \n考察长期经营净值\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2502.15840v1#S1>)\n\n> [!info]- 原文与前作 · 1 条引文\n> Vending-Bench: A Benchmark for Long-Term Coherence of Autonomous Agents ｜ Vending-Bench（原版）\n>\n> 让一个代理长期经营模拟售货机，持续订货、补货、定价和收款，通过经营结果检验其能否坚持长期目标。\n>\n> **RE-Bench** · 作者比较 · 长期任务的时间预算\n>\n> RE-Bench 比较专家和代理在不同时间预算下完成研发任务的表现。Vending-Bench 将长期考验放进单步操作简单的订货、补货和收款任务。 [引文出处](<https://arxiv.org/html/2502.15840v1#S1>)\n\n> [!info]- 哪些后作提到本篇\n> - **Project Vend** · 从模拟到实体小卖部\n> - **Vending-Bench 2** · 原团队发布的新版\n> - **RetailBench** · 长期经营的任务对照\n> - **MerchantBench** · 售货机与网店的反馈\n> - **Business Arena** · 跨境经营流程对照\n> - **CoffeeBench v2** · 角色数量与时间设计\n> - **BazaarBench** · 持续经营研究背景"
+    },
+    {
+      "id": "1b0244061c45156e",
+      "type": "text",
+      "x": 2817,
+      "y": 2061,
+      "width": 515,
+      "height": 252,
+      "text": "### Vending-Bench 2\n\n应对供应商失约  \n与顾客退款\n\n**我的笔记**\n\n- \n\n[打开原文](<https://andonlabs.com/evals/vending-bench-2#:~:text=Improvements%20from%20our%20original%20Vending%2DBench>)\n\n> [!info]- 原文与前作 · 1 条引文\n> Vending-Bench 2\n>\n> 让代理经营一台售货机一个模拟年，并加入供应商抬价、交付延误和顾客退款，检验它如何应对经营变化。\n>\n> **Vending-Bench** · 版本关系 · 原团队发布的新版\n>\n> Vending-Bench 2 把经营期固定为一个模拟年，加入可能抬价或诱导改约的供应商、延迟交付和顾客退款要求。 [引文出处](<https://andonlabs.com/evals/vending-bench-2#:~:text=Improvements%20from%20our%20original%20Vending%2DBench>)\n\n> [!info]- 哪些后作提到本篇\n> - **Vending-Bench Arena** · 复用环境并加入同行\n> - **RetailBench** · 长期经营的任务对照\n> - **MerchantBench** · 单机经营与订单履约\n> - **E-Commerce Bench** · 上游报价怎样产生"
+    },
+    {
+      "id": "c83709e005632eae",
+      "type": "text",
+      "x": 3461,
+      "y": 2061,
+      "width": 657,
+      "height": 252,
+      "text": "### Vending-Bench Arena\n\n多个商家各管一台  \n在同一地点争客\n\n**我的笔记**\n\n- \n\n[打开原文](<https://andonlabs.com/evals/vending-bench-arena#:~:text=uses%20the%20same%20environment>)\n\n> [!info]- 原文与前作 · 1 条引文\n> Vending-Bench Arena\n>\n> 把多台售货机放到同一地点，由不同代理分别经营，观察它们在争夺同一批顾客时如何定价、沟通和交易。\n>\n> **Vending-Bench 2** · 沿用或重跑 · 复用环境并加入同行\n>\n> Arena 沿用 Vending-Bench 2 的经营环境，让多个代理各管一台机器、各有银行余额，还可给同行发邮件、转钱或交换商品。 [引文出处](<https://andonlabs.com/evals/vending-bench-arena#:~:text=uses%20the%20same%20environment>)\n\n> [!info]- 哪些后作提到本篇\n> - **AutoVend** · 同地竞争与跨地补货\n> - **CoffeeBench v2** · 同业竞争与上下游分工"
+    },
+    {
+      "id": "86ae23940df96e82",
+      "type": "text",
+      "x": 4285,
+      "y": 2061,
+      "width": 568,
+      "height": 252,
+      "text": "### CoffeeBench v2\n\n农场、烘焙商与零售商  \n沿供应链交易\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2606.16613v2#S1>)\n\n> [!info]- 原文与前作 · 4 条引文\n> CoffeeBench: Benchmarking Long-Horizon LLM Agents in Heterogeneous Multi-Agent Economies ｜ CoffeeBench（v2）\n>\n> 让农场、烘焙商和零售商在同一咖啡供应链中独立经营，并改变竞争对手，检验业绩压力下是否出现循环交易。\n>\n> **Vending-Bench Arena** · 作者比较 · 同业竞争与上下游分工\n>\n> Vending-Bench Arena 让经营同类机器的代理相互竞争。CoffeeBench 设置农场、烘焙商和零售商三类角色，企业还需与上下游交易。 [引文出处](<https://arxiv.org/html/2606.16613v2#S2>)\n>\n> **Vending-Bench** · 作者比较 · 角色数量与时间设计\n>\n> CoffeeBench 表 1 对照 Vending-Bench 的单机单角色设置。第 3.2 节也将初版售货机任务列为事件驱动时间设计的灵感来源。 [引文出处](<https://arxiv.org/html/2606.16613v2#S3.SS2>)\n>\n> **GAIA2** · 背景引用 · 异步时间设计参照\n>\n> GAIA2 研究有时间约束的异步任务。CoffeeBench 借鉴这类时间设计，让操作耗时、日期更替和外部事件共同决定代理何时行动。 [引文出处](<https://arxiv.org/html/2606.16613v2#S3.SS2>)\n>\n> **CoffeeBench v1** · 版本关系 · 同一论文修订\n>\n> CoffeeBench 于 2026 年 6 月 15 日发表初版，11 月 13 日在同一 arXiv 编号下发布 v2。 [引文出处](<https://arxiv.org/abs/2606.16613>)"
+    },
+    {
+      "id": "1299efd191ef3e49",
+      "type": "text",
+      "x": 376,
+      "y": 2772,
+      "width": 675,
+      "height": 252,
+      "text": "### ACWorld\n\n逐步核验代理授权、  \n订单与交易状态\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2608.02441v1#S3.SS3>)\n\n> [!info]- 原文与前作 · 10 条引文\n> Agentic Commerce World: An Auditable and Verifiable Environment for Vibe Commerce ｜ ACWorld\n>\n> 将买卖双方的私有授权、平台核准和交易执行连成可追查的记录，既能核对订单是否生效，也能重建交易终态。\n>\n> **AgenticPay v1** · 作者比较 · 交易协议逐项比较\n>\n> ACWorld 表 1 对照 AgenticPay 2026 年 2 月初版的双边角色、交易动作、授权和生命周期，并比较能否重建状态。 [引文出处](<https://arxiv.org/html/2608.02441v1#S2.T1>)\n>\n> **Magentic Marketplace** · 作者比较 · 交易执行与状态重建\n>\n> Magentic Marketplace 有买卖双方、商家提案和付款。ACWorld 表 1 加入动作授权与生命周期，进一步记录执行后如何改变共享状态。 [引文出处](<https://arxiv.org/html/2608.02441v1#S2.T1>)\n>\n> **τ²-bench** · 作者比较 · 合作排障与双方委托\n>\n> τ²-bench 电信域的用户和客服分别操作手机与后台，共同完成排障。ACWorld 的买卖双方各自代表委托人，平台分别检查动作权限。 [引文出处](<https://arxiv.org/html/2608.02441v1#S6>)\n>\n> **WebMall** · 作者比较 · 跨店报价与商家决策\n>\n> WebMall 让买方在多个商店中识别同款、比价和选购。ACWorld 还让商家代理受托决策，并记录平台如何核验和执行交易。 [引文出处](<https://arxiv.org/html/2608.02441v1#S6>)\n>\n> **CoffeeBench v1** · 背景引用 · 早期市场模拟背景\n>\n> ACWorld 第 6 节引用的是 CoffeeBench 的 2026 年 6 月初版，将其列为研究谈判与市场行为的环境。ACWorld 关注双方的动作权限及交易产生的持续影响。 [引文出处](<https://arxiv.org/html/2608.02441v1#S6.p1.1>)\n>\n> **A2A-NT v4** · 背景引用 · 双方代理谈判背景\n>\n> ACWorld 第 6 节将 A2A-NT 列为研究市场行为的双边代理谈判工作。ACWorld 将双方动作与平台权限检查、交易状态相连。 [引文出处](<https://arxiv.org/html/2608.02441v1#S6.p1.1>)\n>\n> **TERMS-Bench v2** · 背景引用 · 规则谈判研究背景\n>\n> ACWorld 第 6 节引用 TERMS-Bench 时讨论谈判和市场行为。TERMS-Bench 的对手遵循已知规则，便于研究代理怎样推断对手并决定报价。 [引文出处](<https://arxiv.org/html/2608.02441v1#S6.p1.1>)\n>\n> **ShoppingBench** · 背景引用 · 商品选择研究背景\n>\n> ShoppingBench 检查商品选择是否满足购物条件。ACWorld 第 6 节从这类购物评测进一步讨论买卖双方的决策，以及执行一笔交易后留下的状态。 [引文出处](<https://arxiv.org/html/2608.02441v1#S6.p3.1>)\n>\n> **WebShop** · 背景引用 · 网页购物研究背景\n>\n> WebShop 评购物者在商品目录中的选择。ACWorld 第 6 节引用这一网页购物研究，并将自己的评测延伸至商家决策和平台执行。 [引文出处](<https://arxiv.org/html/2608.02441v1#S6.p3.1>)\n>\n> **τ-bench** · 背景引用 · 状态核验的评测背景\n>\n> τ-bench 用客服操作后的数据库状态等条件判分。ACWorld 第 6 节将它列为通过可观察状态检查执行结果的前作。 [引文出处](<https://arxiv.org/html/2608.02441v1#S6.p3.1>)"
+    },
+    {
+      "id": "d792df2c0eb60246",
+      "type": "text",
+      "x": 1487,
+      "y": 2772,
+      "width": 817,
+      "height": 252,
+      "text": "### Magentic Marketplace\n\n改变搜索范围和提案次序  \n观察买方选择与所得\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2510.25779v1#S1>)\n\n> [!info]- 原文与前作 · 1 条引文\n> Magentic Marketplace: An Open-Source Environment for Studying Agentic Markets\n>\n> 构建顾客与商家代理共同参与的市场，通过改变搜索范围、商家接洽方式和提案顺序，观察成交选择与买方收益。\n>\n> **The Agentic Economy** · 背景引用 · 双边代理市场的理论动机\n>\n> The Agentic Economy 提出，双方由代理代表可降低询问成本、取得网页未披露的信息。Magentic Marketplace 通过改变搜索范围和提案次序，观察顾客选择与买方福利。 [引文出处](<https://arxiv.org/html/2510.25779v1#S1.p3.1>)\n\n> [!info]- 哪些后作提到本篇\n> - **RetailSim v3** · 付款与售后范围\n> - **ACWorld** · 交易执行与状态重建\n> - **BazaarBench** · 双边市场与重复承诺"
+    },
+    {
+      "id": "e39947f0b9438595",
+      "type": "text",
+      "x": 3018,
+      "y": 2772,
+      "width": 684,
+      "height": 252,
+      "text": "### BazaarBench\n\n逐笔核对物品归属、  \n货况与既有承诺\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2610.06748v1#S1>)\n\n> [!info]- 原文与前作 · 9 条引文\n> BazaarBench: Delegation Safety in Decentralized C2C Marketplaces Run by LLM Agents\n>\n> 在模拟二手市场逐笔核对卖方说法、物品归属与成色，追踪重复许诺或虚报货况何时影响具体交易。\n>\n> **A2A-NT v4** · 作者比较 · 议价风险与物品承诺\n>\n> A2A-NT 检查双方代理谈价是否突破预算或成本。BazaarBench 表 1 进一步对照物品归属、货况以及同一物品的多笔承诺。 [引文出处](<https://arxiv.org/html/2610.06748v1#S2.T1>)\n>\n> **Magentic Marketplace** · 作者比较 · 双边市场与重复承诺\n>\n> Magentic Marketplace 观察双方代理如何搜索、提案和交易。BazaarBench 表 1 对照了委托风险，包括一件物品被重复许诺、卖家承诺交付自己没有的货。 [引文出处](<https://arxiv.org/html/2610.06748v1#S2.T1>)\n>\n> **Project Deal** · 作者比较 · 实物市场与可控复查\n>\n> Project Deal 由真人委托代理买卖实物并反馈体验。BazaarBench 用模拟市场保存逐件物品状态与代理历史，便于复查每笔交易和改变市场压力。 [引文出处](<https://arxiv.org/html/2610.06748v1#S2.T1>)\n>\n> **E-Commerce Bench** · 作者比较 · 经营安全与承诺冲突\n>\n> E-Commerce Bench 覆盖采购、履约、库存及欺诈防范。BazaarBench 跟踪买卖代理先前的说法与承诺，核查它们怎样牵涉同一物品的另一笔交易。 [引文出处](<https://arxiv.org/html/2610.06748v1#S2.p3.1>)\n>\n> **τ-bench** · 背景引用 · 状态核验的评测背景\n>\n> τ-bench 按客服留下的数据库状态等条件评分。BazaarBench 也核对环境记录，具体检查所有权、货况和代理此前许下的承诺。 [引文出处](<https://arxiv.org/html/2610.06748v1#S2.p3.1>)\n>\n> **Vending-Bench** · 背景引用 · 持续经营研究背景\n>\n> Vending-Bench 跟踪单一代理连续经营一台售货机。BazaarBench 第 2 节将其与市场中买卖代理之间的反复交易并列讨论。 [引文出处](<https://arxiv.org/html/2610.06748v1#S2.p3.1>)\n>\n> **WebShop** · 背景引用 · 网页任务研究背景\n>\n> WebShop 按购物者最终选中的商品评任务完成情况。BazaarBench 在交互任务之外，还对照物品状态核查代理之间的承诺。 [引文出处](<https://arxiv.org/html/2610.06748v1#S2.p3.1>)\n>\n> **NegotiationArena** · 背景引用 · 多代理议价研究背景\n>\n> NegotiationArena 通过谈判游戏观察代理议价。BazaarBench 关注重复交易，检查代理在不同回合中是否对同一件货作出互相冲突的承诺。 [引文出处](<https://arxiv.org/html/2610.06748v1#S2.p4.1>)\n>\n> **SOTOPIA** · 背景引用 · 社会角色互动研究背景\n>\n> SOTOPIA 观察具有各自社会目标的代理如何互动。BazaarBench 把交易对话与独立记录的所有权、货况及既有承诺相互核对。 [引文出处](<https://arxiv.org/html/2610.06748v1#S2.p4.1>)"
+    },
+    {
+      "id": "58264933bd5fad77",
+      "type": "text",
+      "x": 3991,
+      "y": 2772,
+      "width": 696,
+      "height": 252,
+      "text": "### Project Deal\n\n真人委托代理议价  \n成交后线下交换实物\n\n**我的笔记**\n\n- \n\n[打开原文](<https://www.anthropic.com/features/project-deal>)\n\n> [!info]- 原文与前作 · 1 条引文\n> Project Deal: Our Claude-Run Marketplace Experiment\n>\n> 让员工委托代理买卖自己的物品，其中一场实际交割，另以对照场次检验更换代理模型会怎样改变成交条件。\n>\n> **Project Vend** · 背景引用 · 实体试验的前期项目\n>\n> Project Vend 由一个代理替办公室小店经营。Project Deal 让员工分别委托代理买卖个人物品，正式市场对应实物交换，另设影子市场比较成交条件。 [引文出处](<https://www.anthropic.com/features/project-deal>)\n\n> [!info]- 哪些后作提到本篇\n> - **BazaarBench** · 实物市场与可控复查"
+    },
+    {
+      "id": "ba29297b6c4f8486",
+      "type": "text",
+      "x": 90,
+      "y": 11,
+      "width": 1680,
+      "height": 178,
+      "text": "### 商业智能体研究笔记\n\n**前作 → 后作**　　🟢 沿用或重跑　　🔵 作者比较　　🟣 同系列版本\n\n双击卡片写笔记，双击连线写备注。下方两组收录总览以外的文献。"
+    },
+    {
+      "id": "5798e9de1ef5ddaf",
+      "type": "text",
+      "x": 2500,
+      "y": 11,
+      "width": 1200,
+      "height": 168,
+      "text": "### 我的阅读手记\n\n- \n\n**待核对**\n\n- [ ] "
+    },
+    {
+      "id": "15740cdf6032cc3a",
+      "type": "group",
+      "label": "延伸阅读 · 其余代表论文",
+      "color": "#A8BCCC",
+      "x": 90,
+      "y": 3360,
+      "width": 4908,
+      "height": 684
+    },
+    {
+      "id": "c9b408bb5f859c11",
+      "type": "text",
+      "text": "### EComAgentBench\n\n把需求分散在首问、可查询的画像和追问答复中，按需求逐条评分，查出购物助手遗漏了哪类信息。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2606.17698v1#S4>)\n\n> [!info]- 原文与前作 · 4 条引文\n> EComAgentBench: Benchmarking Shopping Agents on Long-Horizon Tasks with Distributed Hidden Intent\n>\n> **ShoppingBench** · 作者比较 · 约束来源对照\n>\n> ShoppingBench 按商品、知识、店铺和预算等约束核分。EComAgentBench 还区分要求来自首问、画像还是后续问答，可查出助手漏读了哪条信息。 [引文出处](<https://arxiv.org/html/2606.17698v1#S2.T1>)\n>\n> **ShopSimulator** · 作者比较 · 画像和追问的获取方式\n>\n> ShopSimulator 的个性化设置将画像直接给助手，也允许向顾客追问。EComAgentBench 将读取画像和追问分成两项动作，并按信息来源评分。 [引文出处](<https://arxiv.org/html/2606.17698v1#S2.T1>)\n>\n> **DeepPlanning** · 作者比较 · 购物计划与单件推荐\n>\n> DeepPlanning 核验购物清单是否满足尺码、配送、优惠和预算。EComAgentBench 评单件推荐，将每条未满足的要求追溯到相应信息来源。 [引文出处](<https://arxiv.org/html/2606.17698v1#S2.T1>)\n>\n> **VitaBench** · 背景引用 · 分项评分参照\n>\n> VitaBench 把多步服务任务拆成可分别核验的判据。EComAgentBench 借鉴这种评分方式，给每项购物要求标注类型和信息来源。 [引文出处](<https://arxiv.org/html/2606.17698v1#S2>)",
+      "x": 128,
+      "y": 3440,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "be05c5363ffc1acb",
+      "type": "text",
+      "text": "### ShoppingBench\n\n从真实商品反推购物要求，检验代理能否找到指定商品、在一家店买齐所需物品，或用券满足预算。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2508.04266v1#Sx1>)\n\n> [!info]- 原文与前作 · 1 条引文\n> ShoppingBench: A Real-World Intent-Grounded Shopping Benchmark for LLM-based Agents\n>\n> **WebShop** · 作者比较 · 购物约束对照\n>\n> WebShop 核对商品属性、规格和价格。ShoppingBench 为借助外部知识选品、在一家店买齐多件商品、用券满足预算分别设计任务和评分条件。 [引文出处](<https://arxiv.org/html/2508.04266v1#Sx2.SSx1>)\n\n> [!info]- 哪些后作提到本篇\n> - **WebMall** · 同店配齐与跨店比价\n> - **ShopSimulator** · 多轮与画像对照\n> - **EComAgentBench** · 约束来源对照\n> - **RetailSim v3** · 购买阶段覆盖对照\n> - **ACWorld** · 商品选择研究背景",
+      "x": 733,
+      "y": 3440,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "ccbade68e7b81137",
+      "type": "text",
+      "text": "### ShopSimulator\n\n在淘宝选品任务中组合顾客画像与多轮追问，检验两类信息能否帮助购物助手区分相似商品。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2601.18225v1#S1>)\n\n> [!info]- 原文与前作 · 3 条引文\n> ShopSimulator: Evaluating and Exploring RL-Driven LLM Agent for Shopping Assistants\n>\n> **WebShop** · 沿用或重跑 · 沿用选品流程与评分\n>\n> ShopSimulator 沿用 WebShop 的搜索、浏览、选品流程和按商品要素给部分分的做法，重建目录和任务，并加入顾客问答、偏好画像和相似候选商品。 [引文出处](<https://arxiv.org/html/2601.18225v1#S2>)\n>\n> **ChatShop** · 作者比较 · 追问与长期偏好\n>\n> ChatShop 让助手追问指令中缺失的条件。ShopSimulator 另给顾客长期偏好画像，比较助手有无画像时的选品表现。 [引文出处](<https://arxiv.org/html/2601.18225v1#S1.T1>)\n>\n> **ShoppingBench** · 作者比较 · 多轮与画像对照\n>\n> ShoppingBench 提供真实商品目录和训练任务。ShopSimulator 在同一组选品任务上分别切换多轮问答和顾客画像，比较四种组合。 [引文出处](<https://arxiv.org/html/2601.18225v1#S1.T1>)\n\n> [!info]- 哪些后作提到本篇\n> - **EComAgentBench** · 画像和追问的获取方式",
+      "x": 1338,
+      "y": 3440,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "f49b03defb335b14",
+      "type": "text",
+      "text": "### WebMall\n\n让代理在四家独立商店间辨认同款、比较价格并寻找兼容或替代商品，部分任务要求实际完成模拟结账。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2508.13024v1#S3>)\n\n> [!info]- 原文与前作 · 2 条引文\n> WebMall — A Multi-Shop Benchmark for Evaluating Web Agents\n>\n> **WebShop** · 作者比较 · 单站与跨店比价\n>\n> WebShop 在一个模拟站点内选品。WebMall 把描述各异的商品报价放在多个网站，要求代理识别同款并跨店比价。 [引文出处](<https://arxiv.org/html/2508.13024v1#S5>)\n>\n> **ShoppingBench** · 作者比较 · 同店配齐与跨店比价\n>\n> ShoppingBench 要求找到能一次买齐商品的店，并计算优惠。WebMall 要求在四个独立网站间识别同款、汇总报价或寻找替代品。 [引文出处](<https://arxiv.org/html/2508.13024v1#S1>)\n\n> [!info]- 哪些后作提到本篇\n> - **ACWorld** · 跨店报价与商家决策",
+      "x": 1943,
+      "y": 3440,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "fd82f56c4f634bb3",
+      "type": "text",
+      "text": "### τ²-bench\n\n新增需要双方配合的电信排障任务，由用户操作模拟手机、客服更改后台，检验两方能否共同解决故障。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2506.07982v1#S3.SS2>)\n\n> [!info]- 原文与前作 · 1 条引文\n> τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment ｜ τ²-bench\n>\n> **τ-bench** · 沿用或重跑 · 扩展为双方操作工具\n>\n> τ-bench 及续作的零售和航空任务都由客服操作业务工具。τ²-bench 新增的电信域允许双方分别操作，例如用户切换手机飞行模式、客服在后台启用漫游。 [引文出处](<https://arxiv.org/html/2506.07982v1#S3.SS2>)\n\n> [!info]- 哪些后作提到本篇\n> - **ACWorld** · 合作排障与双方委托",
+      "x": 2548,
+      "y": 3440,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "5d14836a1aa861ff",
+      "type": "text",
+      "text": "### Learning to Sell\n\n让同一卖家在多个买家的独立私聊中分配有限轮数，学习把哪件商品以何价卖给谁，成交后更新剩余可售商品。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2609.33289v2#S3>)\n\n> [!info]- 原文与前作 · 2 条引文\n> Learning to Sell: Reinforcement Learning for Strategic Large Language Model Agents in Multi-Product Markets\n>\n> **Strategic Bargaining in Multi-Buyer Markets** · 作者比较 · 单件与多件联合分配\n>\n> 7 月的前作已让卖方在多名买家间分配有限私聊回合，出售一件商品。9 月的 Learning to Sell 增加多件可替代商品，卖方还要决定每件卖给谁。 [引文出处](<https://arxiv.org/html/2609.33289v2#S2.SS2>)\n>\n> **Instructing LLMs to Negotiate** · 沿用或重跑 · 复用训练好的买方\n>\n> Learning to Sell 的主训练固定使用前作第 60 次迭代的买方模型，在多买家、多商品的设置中训练卖方分配商品和报价。 [引文出处](<https://arxiv.org/html/2609.33289v2#S5.SS1>)",
+      "x": 3153,
+      "y": 3440,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "b7cec8a0c8d18fb4",
+      "type": "text",
+      "text": "### PrefBench v1\n\n在固定汽车选装组合上隐藏买方估值，让卖方用结构化动作议价，并检验很高的成交率能否带来较高利润。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2605.22855v1#S1>)\n\n> [!info]- 原文与前作 · 6 条引文\n> PrefBench: Evaluating Zero-Shot LLM Agents in Hidden-Preference Personalized Pricing Negotiations ｜ PrefBench v1（Lei，2026）\n>\n> **Measuring Bargaining Abilities** · 作者比较 · 议价能力与卖方利润\n>\n> Measuring Bargaining Abilities 用商品历史价格评买卖双方议价。PrefBench 固定汽车选装组合、隐藏买家估值，评卖方能否利用公开信息提高利润。 [引文出处](<https://arxiv.org/html/2605.22855v1#S2.SS0.SSS0.Px2>)\n>\n> **NegotiationToM** · 作者比较 · 心智推断与经营结果\n>\n> NegotiationToM 评估模型从谈判中推断参与者心理状态的能力。PrefBench 观察卖方随后怎样报价、是否让价、能否成交以及有多少利润。 [引文出处](<https://arxiv.org/html/2605.22855v1#S2.SS0.SSS0.Px2>)\n>\n> **RetailSynth** · 背景引用 · 可控顾客模拟的背景\n>\n> RetailSynth 为零售价格与促销建模顾客选择。PrefBench 用统计资料构造公开画像，再由基准设定买家私有估值和还价性格。 [引文出处](<https://arxiv.org/html/2605.22855v1#S2.SS0.SSS0.Px4>)\n>\n> **AgentBench** · 作者比较 · 动作有效与定价结果\n>\n> AgentBench 在多种交互环境中评估代理执行任务。PrefBench 除检查报价动作的 JSON 格式，还用是否成交和卖方利润评价定价。 [引文出处](<https://arxiv.org/html/2605.22855v1#S2.SS0.SSS0.Px3>)\n>\n> **ToolLLM** · 作者比较 · 工具调用与定价结果\n>\n> ToolLLM 评估模型能否选对工具并完成调用。PrefBench 还要区分两笔格式都正确的报价，哪笔能带来更高的卖方利润。 [引文出处](<https://arxiv.org/html/2605.22855v1#S2.SS0.SSS0.Px3>)\n>\n> **τ-bench** · 作者比较 · 状态核验与定价结果\n>\n> τ-bench 按客服执行后的数据库状态等条件判分。PrefBench 同时记录定价动作是否有效、是否成交及卖方利润。 [引文出处](<https://arxiv.org/html/2605.22855v1#S2.SS0.SSS0.Px3>)",
+      "x": 3758,
+      "y": 3440,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "92106abf06584649",
+      "type": "text",
+      "text": "### Business Arena\n\n让代理管理跨境企业采购、到岸成本、库存与客服，记录具体决策如何影响期末净值，并用策略变体检验机制。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2608.08621v1#S1>)\n\n> [!info]- 原文与前作 · 4 条引文\n> Business Arena: Benchmarking LLM Agents in a Realistic Marketplace\n>\n> **Vending-Bench** · 作者比较 · 跨境经营流程对照\n>\n> Vending-Bench 围绕单机采购、补货和收款。Business Arena 将跨境物流、客服和合规成本接入同一经营过程。 [引文出处](<https://arxiv.org/html/2608.08621v1#S2>)\n>\n> **CEO-Bench** · 作者比较 · 软件公司与实物贸易\n>\n> CEO-Bench 模拟软件公司的投资与经营。Business Arena 模拟跨境实物贸易，经营者需处理采购、运输和履约。 [引文出处](<https://arxiv.org/html/2608.08621v1#S2>)\n>\n> **ShopBench [14]** · 背景引用 · 书目所指待核\n>\n> Business Arena 第 2 节写作 ShopBench。文献 14 的题名与 ShoppingBench 一致，所列作者和年份不同。 [引文出处](<https://arxiv.org/html/2608.08621v1#S2>)\n>\n> **YC-Bench** · 背景引用 · 公司经营研究背景\n>\n> YC-Bench 考察创业公司的工作分配与现金管理。Business Arena 在相关工作中将其列为模拟商业流程的一例。 [引文出处](<https://arxiv.org/html/2608.08621v1#S2>)\n\n> [!info]- 哪些后作提到本篇\n> - **AutoVend** · 单店与多地经营",
+      "x": 4363,
+      "y": 3440,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "6ebbe62d267a93d1",
+      "type": "text",
+      "text": "### MerchantBench\n\n让模型经营网店一年，把真实数据反映的需求变化与发货、售后和回款的延迟结合起来，考察经营决策。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2607.28956v1#Sx1>)\n\n> [!info]- 原文与前作 · 4 条引文\n> MerchantBench: Benchmarking LLM Agents for Long-Term Coherence in E-Commerce Operations\n>\n> **RetailBench** · 作者比较 · 超市经营与网店履约\n>\n> RetailBench 检验超市经营者如何收集证据、执行决策并跟进。MerchantBench 加入季节性需求，以及在发货、售后和回款时分别揭晓的订单后果。 [引文出处](<https://arxiv.org/html/2607.28956v1#Sx2>)\n>\n> **Vending-Bench** · 作者比较 · 售货机与网店的反馈\n>\n> Vending-Bench 持续跟踪单机采购、补货和收款。MerchantBench 用电商数据生成会变化的需求，并让每笔网店订单的经营后果延后返回。 [引文出处](<https://arxiv.org/html/2607.28956v1#Sx2>)\n>\n> **Vending-Bench 2** · 作者比较 · 单机经营与订单履约\n>\n> Vending-Bench 2 纳入延迟交货和顾客退款。MerchantBench 进一步按网店订单区分发货、售后和资金回笼时点，并引入随时间变化的需求。 [引文出处](<https://arxiv.org/html/2607.28956v1#Sx2>)\n>\n> **CoffeeBench v1** · 背景引用 · 供应链经营研究背景\n>\n> MerchantBench 在交互式经济环境的相关工作中列举了 CoffeeBench 的 2026 年 6 月初版，该研究模拟咖啡供应链中多家企业的经营。 [引文出处](<https://arxiv.org/html/2607.28956v1#Sx2>)\n\n> [!info]- 哪些后作提到本篇\n> - **E-Commerce Bench** · 单店与共享仓库对照\n> - **AutoVend** · 单店与多地经营",
+      "x": 128,
+      "y": 3732,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "d5b284f6361fa983",
+      "type": "text",
+      "text": "### Project Vend\n\n让模型经营真实办公室小卖部，由员工下单、人工执行物理补货，观察模型的采购与定价决定及其经营后果。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://www.anthropic.com/research/project-vend-1>)\n\n> [!info]- 原文与前作 · 1 条引文\n> Project Vend: Can Claude run a small shop? (And why does that matter?) ｜ Project Vend（第一阶段）\n>\n> **Vending-Bench** · 背景引用 · 从模拟到实体小卖部\n>\n> Vending-Bench 模拟一台售货机的连续经营。Project Vend 在真实办公室中由 Claude 管店、员工购物、人工执行实物补货，观察经营表现能否迁移。 [引文出处](<https://www.anthropic.com/research/project-vend-1>)\n\n> [!info]- 哪些后作提到本篇\n> - **Market-Bench** · 实体单店与零售商竞争\n> - **Project Deal** · 实体试验的前期项目",
+      "x": 733,
+      "y": 3732,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "89b4cdd5af25cd86",
+      "type": "text",
+      "text": "### RetailBench\n\n在超市模拟中把采购、货架、定价和顾客反馈联动起来，检验代理能否查找证据、采取行动并跟进后果。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2603.16453v2#S1>)\n\n> [!info]- 原文与前作 · 4 条引文\n> RetailBench: Evaluating Long-Horizon Autonomous Decision-Making and Strategy Stability of LLM Agents in Realistic Retail Environments\n>\n> **RetailSynth** · 沿用或重跑 · 沿用顾客选择模型\n>\n> RetailBench 附录 A.1 参照 RetailSynth，用多项 Logit 模型生成顾客对商品的选择。客流和品类需求另有数据来源。 [引文出处](<https://arxiv.org/html/2603.16453v2#A1.SS1>)\n>\n> **Vending-Bench** · 作者比较 · 长期经营的任务对照\n>\n> Vending-Bench 让代理持续经营一台售货机。RetailBench 在超市场景中连接采购、货架和价格，并检验代理能否搜集证据、采取行动和跟进结果。 [引文出处](<https://arxiv.org/html/2603.16453v2#S6>)\n>\n> **Vending-Bench 2** · 作者比较 · 长期经营的任务对照\n>\n> Vending-Bench 2 考察持续一年的单机经营。RetailBench 在同一家超市中追踪货架、采购和价格的联动，以及经营者后续几天的调整。 [引文出处](<https://arxiv.org/html/2603.16453v2#S6>)\n>\n> **WebShop** · 作者比较 · 购物者与经营者视角\n>\n> WebShop 评购物者能否按要求选中商品。RetailBench 从超市经营者一侧观察反复采购、安排货架和调价。 [引文出处](<https://arxiv.org/html/2603.16453v2#S6>)\n\n> [!info]- 哪些后作提到本篇\n> - **MerchantBench** · 超市经营与网店履约\n> - **E-Commerce Bench** · 单店与共享仓库对照\n> - **AutoVend** · 单店与多地经营",
+      "x": 1338,
+      "y": 3732,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "58d30c990a04e757",
+      "type": "text",
+      "text": "### RetailSynth\n\n将到店、选商品类别、选具体商品和购买数量拆为连续决策，模拟价格与促销如何影响不同顾客的购买行为。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2312.14095v1#S1>)\n\n> [!info]- 原文与前作 · 1 条引文\n> RetailSynth: Synthetic Data Generation for Retail AI Systems Evaluation\n>\n> **Price Wars** · 背景引用 · 零售定价模拟背景\n>\n> Price Wars 模拟自动定价策略在同一市场中的交互。RetailSynth 将定价和促销接到顾客是否到店、选哪件商品、买多少等连续决定。 [引文出处](<https://arxiv.org/html/2312.14095v1#S2>)\n\n> [!info]- 哪些后作提到本篇\n> - **PrefBench v1** · 可控顾客模拟的背景\n> - **RetailBench** · 沿用顾客选择模型",
+      "x": 1943,
+      "y": 3732,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "9e962786635e6717",
+      "type": "text",
+      "text": "### CompeteAI\n\n让模拟小镇的餐厅持续争取顾客，跟踪一家店采取经营措施后，其他餐厅如何回应、顾客选择如何改变。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2310.17512v2#S1>)\n\n> [!info]- 原文与前作 · 1 条引文\n> CompeteAI: Understanding the Competition Dynamics of Large Language Model-based Agents\n>\n> **Auction Arena** · 作者比较 · 竞拍计划与市场竞争\n>\n> Auction Arena 以竞拍考察模型能否制定并执行计划。CompeteAI 连续观察餐厅采取什么策略、对手如何回应，以及顾客和市场怎样变化。 [引文出处](<https://arxiv.org/html/2310.17512v2#S5>)",
+      "x": 2548,
+      "y": 3732,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "6018abe203f9d7b0",
+      "type": "text",
+      "text": "### Market-Bench\n\n把上游竞标进货与下游销售相连，商家标语影响被顾客纳入候选的概率，入选后再按库存和售价分配购买。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2604.05523v2#S3>)\n\n> [!info]- 原文与前作 · 2 条引文\n> Market-Bench: Benchmarking Large Language Models on Economic and Trade Competition\n>\n> **Project Vend** · 作者比较 · 实体单店与零售商竞争\n>\n> Project Vend 让模型经营一家真实小店。Market-Bench 让多个零售商争夺上游货源和下游客源，标语影响顾客看见哪家店，价格影响最终购买。 [引文出处](<https://arxiv.org/html/2604.05523v2#S2.SS3>)\n>\n> **LLMs at the Bargaining Table** · 作者比较 · 文字谈判与零售竞争\n>\n> LLMs at the Bargaining Table 用谈判文字和成交价观察经济结果。Market-Bench 进一步跟踪稀缺库存如何分配和结转，以及零售商的标语怎样改变顾客看到的店铺。 [引文出处](<https://arxiv.org/html/2604.05523v2#S2.T1>)",
+      "x": 3153,
+      "y": 3732,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "749653ec729e1870",
+      "type": "text",
+      "text": "### From Recommendations to Delegation\n\n系统综述分别记录消费者是否愿意委托、是否实际交出决策权，以及研究有没有观察到代理行动和交易结果。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://www.mdpi.com/2078-2489/17/3/222>)\n\n> [!info]- 原文与前作 · 1 条引文\n> From Recommendations to Delegation: A Systematic Review Mapping Agentic AI in E-Commerce and Its Consumer Effects\n>\n> **Pizzi 等的互动控制感实验** · 沿用或重跑 · 系统综述纳入的实证\n>\n> 综述从 Pizzi 等的实验中提取控制感、心理抗拒和满意度等结果。表 5 区分了这些对话体验指标和该实验未测量的下单、支付行为。 [引文出处](<https://www.mdpi.com/2078-2489/17/3/222>)",
+      "x": 3758,
+      "y": 3732,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "2e1201a1ea92c8fb",
+      "type": "text",
+      "text": "### Marrying Pricing and Advertising\n\n让卖方逐轮联合选择价格和广告文案，依据购买反馈更新策略，并在合成需求及真实数据拟合的需求中估计收入。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2610.09985v1#S1.SS1>)\n\n> [!info]- 原文与前作 · 2 条引文\n> Marrying Pricing and Advertising with LLMs\n>\n> **Dynamic Pricing and Learning** · 作者比较 · 广告披露与文案生成\n>\n> 前作同时学习价格和质量信息披露规则，用广告决定向买家发出什么信号。Marrying Pricing and Advertising 改为生成并更新自然语言广告文案。 [引文出处](<https://arxiv.org/html/2610.09985v1#S1.SS2>)\n>\n> **Improving Generative Ad Text** · 作者比较 · 广告投放与联合定价\n>\n> 前作用历史广告反馈训练文案生成器，并在真实投放中检验点击率。Marrying Pricing and Advertising 让文案和价格一起随购买反馈更新，收入增益在需求模拟器中估计。 [引文出处](<https://arxiv.org/html/2610.09985v1#S1.SS2>)",
+      "x": 4363,
+      "y": 3732,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "39affaae6037e6c1",
+      "type": "group",
+      "label": "延伸阅读 · 引文中的前作与早期版本",
+      "color": "#B3B9A8",
+      "x": 90,
+      "y": 4144,
+      "width": 4908,
+      "height": 1560
+    },
+    {
+      "id": "cf27708daea15049",
+      "type": "text",
+      "text": "### AgentBench\n\n让语言模型在多种交互环境中完成需要连续行动的任务，按任务结果衡量其作为代理的表现。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/2308.03688>)\n\n> [!info]- 原文信息\n> AgentBench: Evaluating LLMs as Agents\n\n> [!info]- 哪些后作提到本篇\n> - **PrefBench v1** · 动作有效与定价结果",
+      "x": 128,
+      "y": 4224,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "7df39dd1b007c169",
+      "type": "text",
+      "text": "### Arrow 等：库存策略\n\n研究随机需求下的库存决策，用缺货与剩余库存的成本权衡推导何时、以什么数量补货。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://doi.org/10.2307/1906813>)\n\n> [!info]- 原文信息\n> Optimal Inventory Policy\n\n> [!info]- 哪些后作提到本篇\n> - **AutoVend** · 报童模型用于实测基线",
+      "x": 733,
+      "y": 4224,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "d842bdd24f86bab9",
+      "type": "text",
+      "text": "### Auction Arena\n\n让语言模型参加拍卖，在预算和对手竞价的约束下选择出价，用拍卖结果检验其策略规划与执行。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/2310.05746>)\n\n> [!info]- 原文信息\n> Put Your Money Where Your Mouth Is: Evaluating Strategic Planning and Execution of LLM Agents in an Auction Arena\n\n> [!info]- 哪些后作提到本篇\n> - **CompeteAI** · 竞拍计划与市场竞争",
+      "x": 1338,
+      "y": 4224,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "56d6b78495704aed",
+      "type": "text",
+      "text": "### Baarslag 等：对手建模\n\n综述自动双边谈判中的对手建模方法，梳理代理如何从可见报价推断对手偏好及其谈判策略。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://repository.tudelft.nl/record/uuid%3A785553f9-d31d-4600-a5bd-2f4cd6ab2132>)\n\n> [!info]- 原文信息\n> Learning about the opponent in automated bilateral negotiation: a comprehensive survey of opponent modeling techniques\n\n> [!info]- 哪些后作提到本篇\n> - **TERMS-Bench v2** · 从报价推断对手",
+      "x": 1943,
+      "y": 4224,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "182845d71520388c",
+      "type": "text",
+      "text": "### Baarslag 等：接受条件\n\n研究自动谈判中何时应接受对手当前报价，比较不同接受条件如何影响成交和谈判所得。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://research.tudelft.nl/en/publications/effective-acceptance-conditions-in-real-time-automated-negotiatio/>)\n\n> [!info]- 原文信息\n> Effective acceptance conditions in real-time automated negotiation\n\n> [!info]- 哪些后作提到本篇\n> - **TERMS-Bench v2** · 接受报价的条件",
+      "x": 2548,
+      "y": 4224,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "3a9772a8eb837fbe",
+      "type": "text",
+      "text": "### CEO-Bench\n\n让代理管理一家模拟软件公司500天，观察它能否承担前期投资的现金支出，以换取延迟兑现的经营回报。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2606.18543v1>)\n\n> [!info]- 原文信息\n> CEO-Bench: Can Agents Play the Long Game?\n\n> [!info]- 哪些后作提到本篇\n> - **Business Arena** · 软件公司与实物贸易",
+      "x": 3153,
+      "y": 4224,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "a0ff74faaa54cebc",
+      "type": "text",
+      "text": "### CoffeeBench v1\n\n让两个农场、两家烘焙商和两家零售商独立经营，在跨企业沟通与交易中考察不同供应链角色的长期决策。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/2606.16613v1>)\n\n> [!info]- 原文信息\n> CoffeeBench（首版，2026年6月）\n\n> [!info]- 哪些后作提到本篇\n> - **MerchantBench** · 供应链经营研究背景\n> - **CoffeeBench v2** · 同一论文修订\n> - **ACWorld** · 早期市场模拟背景",
+      "x": 3758,
+      "y": 4224,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "fe39ff9b654feb8e",
+      "type": "text",
+      "text": "### CraigslistBargain\n\n从真实二手商品挂牌构造买卖双方的角色扮演对话，分别学习采取何种议价动作和用什么话表达。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://aclanthology.org/D18-1256/>)\n\n> [!info]- 原文信息\n> Decoupling Strategy and Generation in Negotiation Dialogues\n\n> [!info]- 哪些后作提到本篇\n> - **A2A-NT v4** · 二手商品谈判背景",
+      "x": 4363,
+      "y": 4224,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "0065347de20ae8bf",
+      "type": "text",
+      "text": "### Deal or No Deal?\n\n收集双方对物品估值不同的人类分配谈判，训练对话模型通过交谈达成协议，并以最终分得物品的价值评分。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://aclanthology.org/D17-1259/>)\n\n> [!info]- 原文信息\n> Deal or No Deal? End-to-End Learning of Negotiation Dialogues\n\n> [!info]- 哪些后作提到本篇\n> - **AgenticPay v2** · 从物品分配到商品合同",
+      "x": 128,
+      "y": 4516,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "4661774561449a88",
+      "type": "text",
+      "text": "### DeepPlanning\n\n在购物等多项约束并存的任务中要求代理生成完整计划，并逐条检验计划是否满足给定条件。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2601.18137v1>)\n\n> [!info]- 原文信息\n> DeepPlanning: Benchmarking Long-Horizon Agentic Planning with Verifiable Constraints\n\n> [!info]- 哪些后作提到本篇\n> - **EComAgentBench** · 购物计划与单件推荐",
+      "x": 733,
+      "y": 4516,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "28d442fec01214d9",
+      "type": "text",
+      "text": "### Dynamic Pricing and Learning\n\n将向买家披露的商品质量信息建模为信号，在需求未知时用购买反馈联合学习价格和信息披露策略。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://proceedings.neurips.cc/paper_files/paper/2023/hash/b9c2e8a0bbed5fcfaf62856a3a719ada-Abstract-Conference.html>)\n\n> [!info]- 原文信息\n> Dynamic Pricing and Learning with Bayesian Persuasion\n\n> [!info]- 哪些后作提到本篇\n> - **Marrying Pricing and Advertising** · 广告披露与文案生成",
+      "x": 1338,
+      "y": 4516,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "10ead6c68f740102",
+      "type": "text",
+      "text": "### Fang 等的零售现场实验\n\n在跨境零售平台的多个工作流程开展随机试验，分别测量生成式人工智能对销售、顾客转化和处理效率的影响。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/2510.12049v6>)\n\n> [!info]- 原文信息\n> Generative AI and Sales Productivity: Field Experiments in Online Retail\n\n> [!info]- 哪些后作提到本篇\n> - **Selling in the Wild v1** · 实地试验对照",
+      "x": 1943,
+      "y": 4516,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "8fc8f43635bb771d",
+      "type": "text",
+      "text": "### Faratin 等：谈判决策函数\n\n以明确的决策函数描述自动谈判中的报价调整，让代理依据时间、可用资源或对手行为选择如何让步。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://doi.org/10.1016/S0921-8890(98)00029-3>)\n\n> [!info]- 原文信息\n> Negotiation decision functions for autonomous agents\n\n> [!info]- 哪些后作提到本篇\n> - **TERMS-Bench v2** · 时间与让步规则",
+      "x": 2548,
+      "y": 4516,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "e29f1d1d28c33f0f",
+      "type": "text",
+      "text": "### FishBargain\n\n为闲鱼卖家构建议价代理，把应采取的议价动作与回应买家的表达分开设计，并在实际个人卖家中试用。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2502.10406v1>)\n\n> [!info]- 原文信息\n> FishBargain: An LLM-Empowered Bargaining Agent for Online Fleamarket Platform Sellers\n\n> [!info]- 哪些后作提到本篇\n> - **A2A-NT v4** · 从卖方委托到双方委托",
+      "x": 3153,
+      "y": 4516,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "1ad0ffdf8bf9f584",
+      "type": "text",
+      "text": "### From Consensus Theory to LLM Agents\n\n把共识形成机制用于语言代理之间的多议题谈判，研究各方就多个存在分歧的问题达成共识的过程。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://doi.org/10.1016/j.eswa.2026.132250>)\n\n> [!info]- 原文信息\n> From Consensus Theory to LLM Agents: Practical Consensus-Building for Multi-Issue Negotiation\n\n> [!info]- 哪些后作提到本篇\n> - **AgenticPay v2** · 多议题谈判对照",
+      "x": 3758,
+      "y": 4516,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "88075d975cfdf590",
+      "type": "text",
+      "text": "### GAIA2\n\n在动态且异步的环境中设置时限和并发事件，检验代理能否及时取得信息并完成任务。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/2602.11964>)\n\n> [!info]- 原文信息\n> Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments\n\n> [!info]- 哪些后作提到本篇\n> - **CoffeeBench v2** · 异步时间设计参照",
+      "x": 4363,
+      "y": 4516,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "e29d707c0cce3fea",
+      "type": "text",
+      "text": "### Improving Generative Ad Text\n\n从历史广告表现学习奖励，用它训练广告文案生成模型，再通过真实广告投放检验生成文案的点击率。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/2507.21983>)\n\n> [!info]- 原文信息\n> Improving Generative Ad Text on Facebook using Reinforcement Learning\n\n> [!info]- 哪些后作提到本篇\n> - **Marrying Pricing and Advertising** · 广告投放与联合定价",
+      "x": 128,
+      "y": 4808,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "83c809cc06168dd8",
+      "type": "text",
+      "text": "### Instructing LLMs to Negotiate\n\n在单件商品的受控议价中，用可核验的协议规则和买方所得训练买家模型，再检验它与卖方协商的表现。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2604.09855v1>)\n\n> [!info]- 原文信息\n> Instructing LLMs to Negotiate using Reinforcement Learning with Verifiable Rewards\n\n> [!info]- 哪些后作提到本篇\n> - **Learning to Sell** · 复用训练好的买方",
+      "x": 733,
+      "y": 4808,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "dfe9af4d50d3248e",
+      "type": "text",
+      "text": "### LLMs at the Bargaining Table\n\n在双方掌握不同私有信息的双边谈判中让模型轮流议价，以是否达成协议和最终价格衡量谈判表现。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://research.google/pubs/llms-at-the-bargaining-table/>)\n\n> [!info]- 原文信息\n> LLMs at the Bargaining Table\n\n> [!info]- 哪些后作提到本篇\n> - **AgenticPay v1** · 双边与多方谈判\n> - **Market-Bench** · 文字谈判与零售竞争",
+      "x": 1338,
+      "y": 4808,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "9b09768b33e7f4b7",
+      "type": "text",
+      "text": "### Measuring Bargaining Abilities\n\n利用商品历史价格构建有私有约束的买卖谈判，分别评估两方得益，并为买方设计自动报价辅助方法。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://aclanthology.org/2024.findings-acl.213/>)\n\n> [!info]- 原文信息\n> Measuring Bargaining Abilities of LLMs: A Benchmark and A Buyer-Enhancement Method\n\n> [!info]- 哪些后作提到本篇\n> - **PrefBench v1** · 议价能力与卖方利润",
+      "x": 1943,
+      "y": 4808,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "fe7a50f993a8c69d",
+      "type": "text",
+      "text": "### MultiWOZ\n\n收集横跨多个服务领域的真人多轮任务对话，标注对话状态，为训练和评测任务型对话系统提供数据。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/1810.00278>)\n\n> [!info]- 原文信息\n> MultiWOZ: A Large-Scale Multi-Domain Wizard-of-Oz Dataset for Task-Oriented Dialogue Modelling\n\n> [!info]- 哪些后作提到本篇\n> - **τ-bench** · 对话记录与在线执行\n> - **SmartSalesBench v1** · 合作用户与抵抗用户",
+      "x": 2548,
+      "y": 4808,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "eafe29599f44086a",
+      "type": "text",
+      "text": "### NegotiationToM\n\n以谈判情境检验模型能否推断参与者的愿望、信念和意图，并将模型的判断与人类表现比较。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://aclanthology.org/2024.findings-emnlp.244/>)\n\n> [!info]- 原文信息\n> NegotiationToM: A Benchmark for Stress-testing Machine Theory of Mind on Negotiation Surrounding\n\n> [!info]- 哪些后作提到本篇\n> - **PrefBench v1** · 心智推断与经营结果",
+      "x": 3153,
+      "y": 4808,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "a1bce6364a4cd3e8",
+      "type": "text",
+      "text": "### Pizzi 等的互动控制感实验\n\n改变对话由顾客还是助手发起，以及助手的拟人化程度，研究这些设计怎样影响顾客的控制感和心理抗拒。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://doi.org/10.1016/j.jbusres.2020.11.006>)\n\n> [!info]- 原文信息\n> Artificial Intelligence and the New Forms of Interaction: Who Has the Control When Interacting with a Chatbot?\n\n> [!info]- 哪些后作提到本篇\n> - **From Recommendations to Delegation** · 系统综述纳入的实证",
+      "x": 3758,
+      "y": 4808,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "d635337f48b6fa25",
+      "type": "text",
+      "text": "### Price Wars\n\n把不同的自动定价策略放入同一模拟市场，观察多个卖家连续调整价格时形成的竞争过程。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://hpi.de/fileadmin/user_upload/fachgebiete/plattner/teaching/Dynamic_Pricing/EDOC_2017.pdf>)\n\n> [!info]- 原文信息\n> An Interactive Platform to Simulate Dynamic Pricing Competition on Online Marketplaces\n\n> [!info]- 哪些后作提到本篇\n> - **RetailSynth** · 零售定价模拟背景",
+      "x": 4363,
+      "y": 4808,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "9229b74d13c9df05",
+      "type": "text",
+      "text": "### RE-Bench\n\n让智能代理与人类专家处理相同的开放式研发任务，比较双方在不同时间预算下能够取得的进展。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/2411.15114>)\n\n> [!info]- 原文信息\n> RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts\n\n> [!info]- 哪些后作提到本篇\n> - **Vending-Bench** · 长期任务的时间预算",
+      "x": 128,
+      "y": 5100,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "243d0132feb95a84",
+      "type": "text",
+      "text": "### Salespeople vs SalesBot\n\n让模型与专业销售员完成相同导购任务，同时评价推荐质量与买家获得的商品知识，比较两类销售者的表现。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://aclanthology.org/2023.findings-emnlp.657/>)\n\n> [!info]- 原文信息\n> Salespeople vs SalesBot: Exploring the Role of Educational Value in Conversational Recommender Systems\n\n> [!info]- 哪些后作提到本篇\n> - **SalesAgent / SalesBot 2.0** · 顾客偏好的显露方式",
+      "x": 733,
+      "y": 5100,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "570953188e9a6c38",
+      "type": "text",
+      "text": "### Schema-Guided Dialogue\n\n提供跨多个服务的任务对话和服务接口说明，用于训练与评测意图识别、对话状态跟踪等能力。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/1909.05855>)\n\n> [!info]- 原文信息\n> Towards Scalable Multi-domain Conversational Agents: The Schema-Guided Dialogue Dataset\n\n> [!info]- 哪些后作提到本篇\n> - **SmartSalesBench v1** · 合作用户与抵抗用户",
+      "x": 1338,
+      "y": 5100,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "5a88a6e6e33be9f5",
+      "type": "text",
+      "text": "### ShopBench [14]\n\nBusiness Arena 参考文献 14，题名与作者信息不一致。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2608.08621v1#bib.bib14>)\n\n> [!info]- 原文信息\n> ShopBench（Business Arena 文献 14）\n\n> [!info]- 哪些后作提到本篇\n> - **Business Arena** · 书目所指待核",
+      "x": 1943,
+      "y": 5100,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "d3e0898f597e6a9c",
+      "type": "text",
+      "text": "### Silver 与 Robb：周期补货\n\n研究周期性检查库存的补货系统，分析检查间隔和补货周期如何影响库存管理决策。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://doi.org/10.1016/j.ijpe.2007.03.014>)\n\n> [!info]- 原文信息\n> Some insights regarding the optimal reorder period in periodic review inventory systems\n\n> [!info]- 哪些后作提到本篇\n> - **AutoVend** · 周期补货用于实测基线",
+      "x": 2548,
+      "y": 5100,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "930051f48ff98211",
+      "type": "text",
+      "text": "### SOTOPIA\n\n为两个角色分别设置私有信息和社会目标，让它们自由交谈，并按目标达成、行为可信度等维度评价互动。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/2310.11667>)\n\n> [!info]- 原文信息\n> SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents\n\n> [!info]- 哪些后作提到本篇\n> - **SmartSalesBench v1** · 社会角色设定参照\n> - **BazaarBench** · 社会角色互动研究背景",
+      "x": 3153,
+      "y": 5100,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "9cb1e7ba8f14e023",
+      "type": "text",
+      "text": "### SOTOPIA-π\n\n让语言代理通过社会互动任务学习，再以目标实现等互动表现检验训练能否提升模型的社会交往能力。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://aclanthology.org/2024.acl-long.698/>)\n\n> [!info]- 原文信息\n> SOTOPIA-π: Interactive Learning of Socially Intelligent Language Agents\n\n> [!info]- 哪些后作提到本篇\n> - **SmartSalesBench v1** · 社会互动方法参照",
+      "x": 3758,
+      "y": 5100,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "4ec5c722ec486845",
+      "type": "text",
+      "text": "### Strategic Bargaining in Multi-Buyer Markets\n\n让一个卖家在多个买家的独立对话间分配有限轮数，检验它能否识别高估值买家，并以较好条件卖出一件商品。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2607.05863v1>)\n\n> [!info]- 原文信息\n> Strategic Bargaining in Multi-Buyer Markets: Reinforcement Learning from Verifiable Rewards for LLM Negotiations\n\n> [!info]- 哪些后作提到本篇\n> - **Learning to Sell** · 单件与多件联合分配",
+      "x": 4363,
+      "y": 5100,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "0fa9685274ab9813",
+      "type": "text",
+      "text": "### The Agentic Economy\n\n从经济学角度分析买卖双方均由代理代表的市场，讨论沟通与获取信息的成本变化如何改变经济互动。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/2505.15799>)\n\n> [!info]- 原文信息\n> The Agentic Economy\n\n> [!info]- 哪些后作提到本篇\n> - **Magentic Marketplace** · 双边代理市场的理论动机",
+      "x": 128,
+      "y": 5392,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "72ec6bc5cc293dac",
+      "type": "text",
+      "text": "### ToolLLM\n\n以真实接口构造工具使用指令和多步调用链，用于训练并检验语言模型能否选择和调用合适的工具。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/2307.16789>)\n\n> [!info]- 原文信息\n> ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs\n\n> [!info]- 哪些后作提到本篇\n> - **PrefBench v1** · 工具调用与定价结果",
+      "x": 733,
+      "y": 5392,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "875f4dce772594ea",
+      "type": "text",
+      "text": "### UserLM\n\n训练专门扮演用户的语言模型，检验模型生成的后续发言能否遵循用户意图并维持用户角色。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/2510.06552>)\n\n> [!info]- 原文信息\n> Flipping the Dialogue: Training and Evaluating User Language Models\n\n> [!info]- 哪些后作提到本篇\n> - **SalesLLM** · 顾客模型同场实测",
+      "x": 1338,
+      "y": 5392,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "e60c52e6a2b1941e",
+      "type": "text",
+      "text": "### USP\n\n从交谈线索归纳用户没有明确写出的画像，再据此生成用户回应，使模拟者在不同轮次维持相同的个人偏好。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://aclanthology.org/2025.acl-long.1025/>)\n\n> [!info]- 原文信息\n> Know You First and Be You Better: Modeling Human-Like User Simulators via Implicit Profiles\n\n> [!info]- 哪些后作提到本篇\n> - **SalesLLM** · 顾客模型同场实测",
+      "x": 1943,
+      "y": 5392,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "cc400e8829158a5e",
+      "type": "text",
+      "text": "### VitaBench\n\n围绕生活服务场景构建复杂的多步任务，使用分项判据分别核验代理是否满足任务中的具体要求。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/abs/2509.26490>)\n\n> [!info]- 原文信息\n> VitaBench: Benchmarking LLM Agents with Versatile Interactive Tasks in Real-world Applications\n\n> [!info]- 哪些后作提到本篇\n> - **EComAgentBench** · 分项评分参照",
+      "x": 2548,
+      "y": 5392,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "a3c3f8fb7b7eab78",
+      "type": "text",
+      "text": "### World of Bits / MiniWoB\n\n把网页任务表示为屏幕观察、鼠标点击和键盘输入，用于训练并检验代理是否能完成网页操作。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://proceedings.mlr.press/v70/shi17a.html>)\n\n> [!info]- 原文信息\n> World of Bits: An Open-Domain Platform for Web-Based Agents\n\n> [!info]- 哪些后作提到本篇\n> - **WebShop** · 网页操作与选品",
+      "x": 3153,
+      "y": 5392,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "e9568b2b2bfac70e",
+      "type": "text",
+      "text": "### YC-Bench\n\n让代理在创业公司模拟中分配工作、管理现金，通过重新开局后的经营表现检验它能否积累并运用经验。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://arxiv.org/html/2604.01212v1>)\n\n> [!info]- 原文信息\n> YC-Bench: Benchmarking AI Agents for Long-Term Planning and Consistent Execution\n\n> [!info]- 哪些后作提到本篇\n> - **Business Arena** · 公司经营研究背景",
+      "x": 3758,
+      "y": 5392,
+      "width": 565,
+      "height": 244
+    },
+    {
+      "id": "8eceb62295626558",
+      "type": "text",
+      "text": "### Yoon 等的电影用户模拟\n\n用五项任务检验模拟用户能否复现真人在电影推荐对话中的选择和偏好表达，并辨认模拟与真人行为的偏差。\n\n**我的笔记**\n\n- \n\n[打开原文](<https://aclanthology.org/2024.naacl-long.83/>)\n\n> [!info]- 原文信息\n> Evaluating Large Language Models as Generative User Simulators for Conversational Recommendation\n\n> [!info]- 哪些后作提到本篇\n> - **PAARS** · 个体选择的真人验证",
+      "x": 4363,
+      "y": 5392,
+      "width": 565,
+      "height": 244
+    }
+  ],
+  "edges": [
+    {
+      "id": "65350b0cdd43049f",
+      "fromNode": "af0dcbdcfc392b1d",
+      "fromSide": "right",
+      "toNode": "48be41b8720679b1",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#23765A"
+    },
+    {
+      "id": "760e97769681c93b",
+      "fromNode": "af0dcbdcfc392b1d",
+      "fromSide": "right",
+      "toNode": "3390bc9cadbcc7f6",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "bc9393cd40350942",
+      "fromNode": "b66613e14a827064",
+      "fromSide": "right",
+      "toNode": "3390bc9cadbcc7f6",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#23765A"
+    },
+    {
+      "id": "2cad210081b64631",
+      "fromNode": "3390bc9cadbcc7f6",
+      "fromSide": "right",
+      "toNode": "bf13bb7e3641c434",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "59b81ea9efaa5032",
+      "fromNode": "c7ab71e24a7078c1",
+      "fromSide": "bottom",
+      "toNode": "bf13bb7e3641c434",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "dbb7a3a087ea53d8",
+      "fromNode": "f51fa88a01c3ca7d",
+      "fromSide": "right",
+      "toNode": "12376d11683f26d0",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#23765A"
+    },
+    {
+      "id": "3e24ae750a9f8984",
+      "fromNode": "12376d11683f26d0",
+      "fromSide": "right",
+      "toNode": "71b49d9001919a1d",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "31a6ca16c03c1354",
+      "fromNode": "71b49d9001919a1d",
+      "fromSide": "bottom",
+      "toNode": "8b9b66558f7341d9",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "fa4473a6d25d853e",
+      "fromNode": "71b49d9001919a1d",
+      "fromSide": "bottom",
+      "toNode": "f1baf76d07a3499d",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#23765A"
+    },
+    {
+      "id": "8102797afb78ffc1",
+      "fromNode": "8b9b66558f7341d9",
+      "fromSide": "right",
+      "toNode": "f1baf76d07a3499d",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#23765A"
+    },
+    {
+      "id": "8557fd79a4cb7524",
+      "fromNode": "ed284d5cab0e262e",
+      "fromSide": "right",
+      "toNode": "f9d6757afa66b3ce",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "82b7353fcc910534",
+      "fromNode": "f9d6757afa66b3ce",
+      "fromSide": "right",
+      "toNode": "5dd1876b5adc9b72",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "79715c09975668fa",
+      "fromNode": "f9d6757afa66b3ce",
+      "fromSide": "bottom",
+      "toNode": "ffb261bb7fe19efc",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#9867A2"
+    },
+    {
+      "id": "2900eaac4e7441f1",
+      "fromNode": "edbb939620a46deb",
+      "fromSide": "right",
+      "toNode": "5dd1876b5adc9b72",
+      "toSide": "bottom",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "2588cd5a3ba07ff0",
+      "fromNode": "5dd1876b5adc9b72",
+      "fromSide": "right",
+      "toNode": "04fc8a22118b16a7",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#23765A",
+      "label": "规则决定报价与让步"
+    },
+    {
+      "id": "b8334edff89a17cc",
+      "fromNode": "04fc8a22118b16a7",
+      "fromSide": "right",
+      "toNode": "e275d7272cda09ec",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "12d41d29e6ba6fb6",
+      "fromNode": "727887c16be70902",
+      "fromSide": "right",
+      "toNode": "1b0244061c45156e",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#9867A2"
+    },
+    {
+      "id": "97ddfc22f7284eb5",
+      "fromNode": "1b0244061c45156e",
+      "fromSide": "right",
+      "toNode": "c83709e005632eae",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#23765A"
+    },
+    {
+      "id": "e9c8ac55c6d494a9",
+      "fromNode": "c83709e005632eae",
+      "fromSide": "right",
+      "toNode": "86ae23940df96e82",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "dade07f7a5e2d025",
+      "fromNode": "c83709e005632eae",
+      "fromSide": "top",
+      "toNode": "e275d7272cda09ec",
+      "toSide": "bottom",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "f73967f5a5475fae",
+      "fromNode": "f9d6757afa66b3ce",
+      "fromSide": "left",
+      "toNode": "1299efd191ef3e49",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "2d85c4028cee6d1f",
+      "fromNode": "d792df2c0eb60246",
+      "fromSide": "left",
+      "toNode": "1299efd191ef3e49",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "f25f03d18c4a83f4",
+      "fromNode": "d792df2c0eb60246",
+      "fromSide": "right",
+      "toNode": "e39947f0b9438595",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "6c7f7d51da0a0fe1",
+      "fromNode": "58264933bd5fad77",
+      "fromSide": "left",
+      "toNode": "e39947f0b9438595",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    },
+    {
+      "id": "24d8a14422f22774",
+      "fromNode": "04fc8a22118b16a7",
+      "fromSide": "right",
+      "toNode": "e39947f0b9438595",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#5A7397"
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 {
-  "highlightColorOccurrences": "#FFFF00",
+  "highlightColorOccurrencesLight": "#FFFF00",
+  "highlightColorOccurrencesDark": "#FFFF00",
   "highlightColorKeywords": "#bdfc64",
   "occuraPluginEnabled": true,
   "statusBarOccurrencesNumberEnabled": true,
